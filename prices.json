@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T17:53:46+00:00",
+  "updatedAt": "2026-12-23T01:14:12+00:00",
   "source": "yfinance",
   "totalTickers": 802,
   "indices": [
     "NIFTY500",
     "SP500"
   ],
-  "fxRate": 92.78,
+  "fxRate": 92.38,
   "fxSeries": [
     {
       "d": "2021-12-20",
@@ -5316,3779 +5316,1706 @@
         },
         {
           "d": "2026-12-21",
-          "c": 7292.09
+          "c": 7318.07
         }
       ]
     }
   },
   "prices": {
-    "BBY": {
-      "price": 92.21,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 106.44,
-      "low52w": 53.26
-    },
-    "RVNL": {
-      "price": 181.6,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 398.2,
-      "low52w": 176.8
-    },
-    "PARA": {
-      "price": 2.31,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 39200.0,
-      "low52w": 1.4
-    },
-    "SCHAEFFLER": {
-      "price": 3715.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4445.0,
-      "low52w": 3420.0
-    },
-    "GOLDIETF": {
-      "price": 105.01,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 158.0,
-      "low52w": 103.14
-    },
-    "DPZ": {
-      "price": 368.01,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 422.2,
-      "low52w": 278.74
-    },
-    "CAMS": {
-      "price": 720.3,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 834.21,
-      "low52w": 603.67
-    },
-    "KMI": {
-      "price": 33.38,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 34.44,
-      "low52w": 25.59
-    },
-    "LLOYDSME": {
-      "price": 1516.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2125.0,
-      "low52w": 1042.28
-    },
-    "ALB": {
-      "price": 83.01,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 218.6,
-      "low52w": 75.96
-    },
-    "WEC": {
-      "price": 116.15,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 121.5,
-      "low52w": 98.99
-    },
-    "AIIL": {
-      "price": 509.05,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 683.0,
-      "low52w": 400.0
-    },
-    "3MINDIA": {
-      "price": 27375.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 37487.1,
-      "low52w": 26410.0
-    },
-    "NSLNISP": {
-      "price": 34.78,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 53.75,
-      "low52w": 33.01
-    },
-    "SBIN": {
-      "price": 1086.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1212.84,
-      "low52w": 933.9
-    },
-    "RTX": {
-      "price": 205.88,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 226.02,
-      "low52w": 168.87
-    },
-    "WFC": {
-      "price": 77.96,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 95.61,
-      "low52w": 71.94
-    },
-    "SRF": {
-      "price": 2525.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 3131.26,
-      "low52w": 2178.3
-    },
-    "MTD": {
-      "price": 1672.73,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1806.58,
-      "low52w": 1023.05
-    },
-    "COFORGE": {
-      "price": 2309.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2339.9,
-      "low52w": 1005.76
-    },
-    "GILLETTE": {
-      "price": 7466.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 8853.59,
-      "low52w": 6860.0
-    },
-    "CE": {
-      "price": 43.55,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 70.61,
-      "low52w": 40.39
-    },
-    "MPC": {
-      "price": 364.54,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 492.61,
-      "low52w": 159.63
-    },
-    "JINDALSTEL": {
-      "price": 1098.1,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1303.87,
-      "low52w": 983.64
-    },
-    "VBL": {
-      "price": 427.25,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 554.52,
-      "low52w": 379.29
-    },
-    "SO": {
-      "price": 92.84,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 97.65,
-      "low52w": 81.03
-    },
-    "ADM": {
-      "price": 61.8,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 88.09,
-      "low52w": 55.63
-    },
-    "LHX": {
-      "price": 272.65,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 374.16,
-      "low52w": 231.26
-    },
-    "TT": {
-      "price": 391.24,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 503.45,
-      "low52w": 344.78
-    },
-    "CPRT": {
-      "price": 33.78,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 41.79,
-      "low52w": 25.72
-    },
-    "VEDL": {
-      "price": 223.14,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 779.49,
-      "low52w": 221.12
-    },
-    "ALLE": {
-      "price": 180.21,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 194.92,
-      "low52w": 123.67
-    },
-    "MASTEK": {
-      "price": 1544.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2215.35,
-      "low52w": 1322.97
-    },
-    "BLK": {
-      "price": 1114.38,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1235.84,
-      "low52w": 903.01
-    },
-    "CVS": {
-      "price": 79.13,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 109.89,
-      "low52w": 67.99
-    },
-    "WESTLIFE": {
-      "price": 552.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 723.6,
-      "low52w": 398.12
-    },
-    "VTRS": {
-      "price": 19.67,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 21.07,
-      "low52w": 11.48
-    },
-    "ROUTE": {
-      "price": 413.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 708.86,
-      "low52w": 402.41
-    },
-    "EXPE": {
-      "price": 237.82,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 341.32,
-      "low52w": 183.92
-    },
-    "PRINCEPIPE": {
-      "price": 247.25,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 325.9,
-      "low52w": 204.28
-    },
-    "KLAC": {
-      "price": 136.46,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 306.56,
-      "low52w": 120.78
-    },
-    "C": {
-      "price": 109.53,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 146.41,
-      "low52w": 100.46
-    },
-    "HONAUT": {
-      "price": 28140.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 41495.0,
-      "low52w": 26146.07
-    },
-    "VNO": {
-      "price": 37.2,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 41.6,
-      "low52w": 24.57
-    },
-    "MANYAVAR": {
-      "price": 485.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 595.6,
-      "low52w": 324.51
-    },
-    "MLM": {
-      "price": 548.25,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 706.84,
-      "low52w": 464.2
-    },
-    "ECL": {
-      "price": 303.4,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 318.05,
-      "low52w": 241.18
-    },
-    "ASHOKLEY": {
-      "price": 142.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 210.53,
-      "low52w": 137.2
-    },
-    "RALLIS": {
-      "price": 178.46,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 294.63,
-      "low52w": 174.95
-    },
-    "HDFCMOMENT": {
-      "price": 30.55,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 32.62,
-      "low52w": 27.13
-    },
-    "MARUTI": {
-      "price": 13625.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 17197.29,
-      "low52w": 10985.0
-    },
-    "SUNDARMFIN": {
-      "price": 4099.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5612.41,
-      "low52w": 3816.0
-    },
-    "PCAR": {
-      "price": 105.0,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 136.0,
-      "low52w": 98.0
-    },
-    "CDW": {
-      "price": 182.78,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 191.35,
-      "low52w": 95.69
-    },
-    "TORNTPOWER": {
-      "price": 1160.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1817.8,
-      "low52w": 1131.7
-    },
-    "O": {
-      "price": 58.92,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 65.63,
-      "low52w": 52.66
-    },
-    "RADICO": {
-      "price": 4240.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4808.6,
-      "low52w": 2494.47
-    },
-    "TDY": {
-      "price": 672.1,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 697.67,
-      "low52w": 509.16
-    },
-    "BBWI": {
-      "price": 13.71,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 24.15,
-      "low52w": 13.69
-    },
-    "OKE": {
-      "price": 92.28,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 98.75,
-      "low52w": 67.08
-    },
-    "IOC": {
-      "price": 145.09,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 184.96,
-      "low52w": 124.92
-    },
-    "INCY": {
-      "price": 115.71,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 132.6,
-      "low52w": 89.25
-    },
-    "PYPL": {
-      "price": 55.4,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 62.42,
-      "low52w": 38.03
-    },
-    "VICI": {
-      "price": 23.73,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 28.39,
-      "low52w": 21.99
-    },
-    "MFSL": {
-      "price": 1397.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1892.5,
-      "low52w": 1172.6
-    },
-    "DE": {
-      "price": 629.31,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 719.5,
-      "low52w": 455.31
-    },
-    "DIXON": {
-      "price": 12605.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 14988.47,
-      "low52w": 9592.62
-    },
-    "MRK": {
-      "price": 136.77,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 155.01,
-      "low52w": 97.75
-    },
-    "AXP": {
-      "price": 298.63,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 382.81,
-      "low52w": 286.0
-    },
-    "NOC": {
-      "price": 573.87,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 763.74,
-      "low52w": 467.99
-    },
-    "TAP": {
-      "price": 36.37,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 52.36,
-      "low52w": 35.09
-    },
-    "REG": {
-      "price": 72.86,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 81.93,
-      "low52w": 64.71
-    },
-    "TRGP": {
-      "price": 312.18,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 316.71,
-      "low52w": 170.36
-    },
-    "EMR": {
-      "price": 160.99,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 172.29,
-      "low52w": 121.3
-    },
-    "PNBHOUSING": {
-      "price": 1070.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1226.3,
-      "low52w": 723.95
-    },
-    "LUV": {
-      "price": 41.38,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 54.14,
-      "low52w": 35.25
-    },
-    "FE": {
-      "price": 45.04,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 50.79,
-      "low52w": 42.21
-    },
-    "RSG": {
-      "price": 245.53,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 256.79,
-      "low52w": 195.2
-    },
-    "APD": {
-      "price": 293.12,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 325.29,
-      "low52w": 233.29
-    },
-    "APLAPOLLO": {
-      "price": 1616.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2312.3,
-      "low52w": 1342.2
-    },
-    "CBRE": {
-      "price": 136.25,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 174.27,
-      "low52w": 121.44
-    },
-    "ULTRACEMCO": {
-      "price": 11844.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 12988.0,
-      "low52w": 10118.47
-    },
-    "LATENTVIEW": {
-      "price": 180.82,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 487.6,
-      "low52w": 176.15
-    },
-    "UNP": {
-      "price": 285.18,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 313.05,
-      "low52w": 215.68
-    },
-    "BKR": {
-      "price": 47.77,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 69.59,
-      "low52w": 43.34
-    },
-    "GNRC": {
-      "price": 222.53,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 296.44,
-      "low52w": 136.25
-    },
-    "VRSK": {
-      "price": 209.54,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 224.94,
-      "low52w": 154.73
-    },
-    "IP": {
-      "price": 28.97,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 48.07,
-      "low52w": 28.42
-    },
-    "SENCO": {
-      "price": 269.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 428.76,
-      "low52w": 267.5
-    },
-    "TRV": {
-      "price": 382.11,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 416.71,
-      "low52w": 264.19
-    },
-    "NVDA": {
-      "price": 134.68,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 242.98,
-      "low52w": 118.25
-    },
-    "EXIDEIND": {
-      "price": 397.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 496.4,
-      "low52w": 285.63
-    },
-    "CPB": {
-      "price": 19.97,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 28.61,
-      "low52w": 18.6
-    },
-    "TMO": {
-      "price": 719.16,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 727.07,
-      "low52w": 434.2
-    },
-    "BHARATFORG": {
-      "price": 1880.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2295.0,
-      "low52w": 1318.29
-    },
-    "YATRA": {
-      "price": 102.04,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 191.0,
-      "low52w": 68.01
-    },
-    "MANKIND": {
-      "price": 2791.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2864.7,
-      "low52w": 1909.7
-    },
-    "WAT": {
-      "price": 482.54,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 492.17,
-      "low52w": 282.77
-    },
-    "MU": {
-      "price": 768.44,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1254.61,
-      "low52w": 267.99
-    },
-    "ICE": {
-      "price": 178.9,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 184.4,
-      "low52w": 121.03
-    },
-    "SBUX": {
-      "price": 103.66,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 112.12,
-      "low52w": 81.06
-    },
-    "JSWSTEEL": {
-      "price": 1315.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1370.0,
-      "low52w": 1071.55
-    },
-    "SHREECEM": {
-      "price": 22175.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 28017.18,
-      "low52w": 21355.0
-    },
-    "CAT": {
-      "price": 570.36,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1068.93,
-      "low52w": 508.11
-    },
-    "TATACOMM": {
-      "price": 1701.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2110.0,
-      "low52w": 1310.58
-    },
-    "FLUOROCHEM": {
-      "price": 5465.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5750.0,
-      "low52w": 2914.67
-    },
-    "MPHASIS": {
-      "price": 2383.1,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2897.32,
-      "low52w": 1960.44
-    },
-    "PFC": {
-      "price": 302.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 470.95,
-      "low52w": 299.0
-    },
-    "TGT": {
-      "price": 160.0,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 180.86,
-      "low52w": 90.62
-    },
-    "BANKBARODA": {
-      "price": 290.3,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 315.3,
-      "low52w": 223.82
-    },
-    "BMY": {
-      "price": 56.13,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 67.94,
-      "low52w": 50.43
-    },
-    "STX": {
-      "price": 584.01,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1143.27,
-      "low52w": 273.38
-    },
-    "CMCSA": {
-      "price": 26.53,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 31.56,
-      "low52w": 20.48
-    },
-    "RRKABEL": {
-      "price": 1574.3,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2973.88,
-      "low52w": 1273.83
-    },
-    "PLD": {
-      "price": 129.15,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 150.86,
-      "low52w": 121.15
-    },
-    "IXIGO": {
-      "price": 152.77,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 274.1,
-      "low52w": 136.35
-    },
-    "FEDERALBNK": {
-      "price": 338.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 378.05,
-      "low52w": 241.48
-    },
-    "ONGC": {
-      "price": 217.04,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 295.76,
-      "low52w": 211.08
-    },
-    "ALK": {
-      "price": 35.11,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 60.63,
-      "low52w": 32.33
-    },
-    "HCA": {
-      "price": 498.95,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 552.66,
-      "low52w": 352.76
-    },
-    "BSX": {
-      "price": 45.78,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 100.9,
-      "low52w": 39.57
-    },
-    "ILMN": {
-      "price": 233.21,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 309.35,
-      "low52w": 112.65
-    },
-    "COALINDIA": {
-      "price": 388.35,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 466.69,
-      "low52w": 360.09
-    },
-    "DIS": {
-      "price": 131.87,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 134.39,
-      "low52w": 90.78
-    },
-    "SPGI": {
-      "price": 466.67,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 517.78,
-      "low52w": 357.79
-    },
-    "STZ": {
-      "price": 133.55,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 164.86,
-      "low52w": 109.73
-    },
-    "POWERGRID": {
-      "price": 268.45,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 319.73,
-      "low52w": 239.52
-    },
-    "CPSEETF": {
-      "price": 91.48,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 112.0,
-      "low52w": 84.1
-    },
-    "CANBK": {
-      "price": 123.85,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 157.69,
-      "low52w": 114.63
-    },
-    "INTELLECT": {
-      "price": 484.1,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1058.8,
-      "low52w": 475.0
-    },
-    "WY": {
-      "price": 18.94,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 26.76,
-      "low52w": 18.08
-    },
-    "ZEEL": {
-      "price": 59.91,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 115.59,
-      "low52w": 58.82
-    },
-    "VOLTAS": {
-      "price": 1194.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1577.54,
-      "low52w": 930.5
-    },
-    "EMAMILTD": {
-      "price": 410.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 527.14,
-      "low52w": 352.67
-    },
-    "ROST": {
-      "price": 194.85,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 255.92,
-      "low52w": 177.41
-    },
-    "ADANIPORTS": {
-      "price": 1817.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1979.0,
-      "low52w": 1286.58
-    },
-    "LKQ": {
-      "price": 18.84,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 35.36,
-      "low52w": 16.59
-    },
-    "UAL": {
-      "price": 104.23,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 138.77,
-      "low52w": 84.64
-    },
-    "TFX": {
-      "price": 164.2,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 170.8,
-      "low52w": 99.17
-    },
-    "MDT": {
-      "price": 93.46,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 106.2,
-      "low52w": 72.06
-    },
-    "BRITANNIA": {
-      "price": 4765.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 6168.27,
-      "low52w": 4499.9
-    },
-    "FMC": {
-      "price": 3.39,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 18.0,
-      "low52w": 3.32
-    },
-    "INTU": {
-      "price": 276.75,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 669.82,
-      "low52w": 250.56
-    },
-    "BALKRISIND": {
-      "price": 2335.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2760.66,
-      "low52w": 1959.82
-    },
-    "SCHW": {
-      "price": 94.53,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 114.13,
-      "low52w": 83.42
-    },
-    "IRFC": {
-      "price": 76.37,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 133.7,
-      "low52w": 72.95
-    },
-    "UDR": {
-      "price": 37.49,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 41.02,
-      "low52w": 32.29
-    },
-    "MOM30IETF": {
-      "price": 30.76,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 32.82,
-      "low52w": 26.0
-    },
-    "COST": {
-      "price": 1043.75,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1118.45,
-      "low52w": 818.83
-    },
-    "RELINFRA": {
-      "price": 55.83,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 173.2,
-      "low52w": 42.56
-    },
-    "BANDHANBNK": {
-      "price": 149.51,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 218.86,
-      "low52w": 135.72
-    },
-    "FRT": {
-      "price": 108.81,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 126.84,
-      "low52w": 95.36
-    },
-    "SHRIRAMFIN": {
-      "price": 866.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1144.69,
-      "low52w": 810.1
-    },
-    "CCI": {
-      "price": 90.22,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 92.34,
-      "low52w": 64.51
-    },
-    "NEM": {
-      "price": 106.15,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 134.66,
-      "low52w": 88.33
-    },
-    "RAMCOCEM": {
-      "price": 720.05,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1211.19,
-      "low52w": 658.8
-    },
-    "NATCOPHARM": {
-      "price": 841.25,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1222.88,
-      "low52w": 772.42
-    },
-    "CTAS": {
-      "price": 224.77,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 232.93,
-      "low52w": 160.38
-    },
-    "EOG": {
-      "price": 146.86,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 165.93,
-      "low52w": 99.13
-    },
-    "BXP": {
-      "price": 62.67,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 74.09,
-      "low52w": 47.99
-    },
-    "JSWENERGY": {
-      "price": 482.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 615.26,
-      "low52w": 426.3
-    },
-    "EFX": {
-      "price": 170.14,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 225.92,
-      "low52w": 136.59
-    },
-    "MO": {
-      "price": 76.14,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 80.31,
-      "low52w": 52.17
-    },
-    "ITW": {
-      "price": 276.12,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 299.98,
-      "low52w": 239.04
-    },
-    "PRU": {
-      "price": 109.12,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 127.27,
-      "low52w": 88.57
-    },
-    "HWM": {
-      "price": 243.79,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 309.78,
-      "low52w": 183.39
-    },
-    "ALPHA": {
-      "price": 51.31,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 55.59,
-      "low52w": 42.0
-    },
-    "WMT": {
-      "price": 122.18,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 134.57,
-      "low52w": 101.95
-    },
-    "ALL": {
-      "price": 258.9,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 280.0,
-      "low52w": 187.64
-    },
-    "AMBUJACEM": {
-      "price": 323.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 570.28,
-      "low52w": 315.5
-    },
-    "ITC": {
-      "price": 301.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 390.46,
-      "low52w": 252.8
-    },
-    "NEXT50BETA": {
-      "price": 77.74,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 82.51,
-      "low52w": 64.34
-    },
-    "TMUS": {
-      "price": 167.7,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 220.7,
-      "low52w": 142.74
-    },
-    "COCHINSHIP": {
-      "price": 1083.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1836.04,
-      "low52w": 1058.5
-    },
-    "INDUSINDBK": {
-      "price": 990.85,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1077.85,
-      "low52w": 749.29
-    },
-    "GSFC": {
-      "price": 130.83,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 180.73,
-      "low52w": 129.55
-    },
-    "GOOGL": {
-      "price": 287.97,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 407.79,
-      "low52w": 259.0
-    },
-    "DLR": {
-      "price": 169.81,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 204.49,
-      "low52w": 145.83
-    },
-    "EXR": {
-      "price": 155.93,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 162.03,
-      "low52w": 123.4
-    },
-    "EQIX": {
-      "price": 1045.28,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1113.08,
-      "low52w": 736.25
-    },
-    "LT": {
-      "price": 4259.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4397.05,
-      "low52w": 3256.29
-    },
-    "MARICO": {
-      "price": 948.45,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 972.0,
-      "low52w": 705.08
-    },
-    "TRENT": {
-      "price": 3225.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4332.0,
-      "low52w": 2180.44
-    },
-    "CBOE": {
-      "price": 371.63,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 391.37,
-      "low52w": 225.97
-    },
-    "ON": {
-      "price": 67.46,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 134.92,
-      "low52w": 53.5
-    },
-    "AXISBANK": {
-      "price": 1395.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1481.0,
-      "low52w": 1149.41
-    },
-    "AOS": {
-      "price": 61.05,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 80.43,
-      "low52w": 53.51
-    },
-    "BRO": {
-      "price": 72.8,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 80.65,
-      "low52w": 53.55
-    },
-    "MHK": {
-      "price": 134.51,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 158.81,
-      "low52w": 92.99
-    },
-    "FOX": {
-      "price": 65.34,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 67.48,
-      "low52w": 43.86
-    },
-    "FCX": {
-      "price": 50.81,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 80.07,
-      "low52w": 45.39
-    },
-    "AME": {
-      "price": 237.41,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 260.42,
-      "low52w": 201.83
-    },
-    "MSFT": {
-      "price": 456.62,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 558.07,
-      "low52w": 347.87
-    },
-    "DVN": {
-      "price": 42.76,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 51.87,
-      "low52w": 33.33
-    },
-    "HON": {
-      "price": 228.87,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 257.28,
-      "low52w": 196.36
-    },
-    "PAYTM": {
-      "price": 1632.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1960.0,
-      "low52w": 930.6
-    },
-    "SJM": {
-      "price": 125.99,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 138.68,
-      "low52w": 85.74
-    },
-    "SIEMENS": {
-      "price": 3707.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4149.4,
-      "low52w": 2812.18
-    },
-    "SILVERADD": {
-      "price": 13.74,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 39.0,
-      "low52w": 13.68
-    },
-    "RPOWER": {
-      "price": 15.57,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 38.7,
-      "low52w": 15.11
-    },
-    "USB": {
-      "price": 52.52,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 65.47,
-      "low52w": 48.92
-    },
-    "UPS": {
-      "price": 113.24,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 121.3,
-      "low52w": 89.72
-    },
-    "STARCEMENT": {
-      "price": 149.93,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 241.6,
-      "low52w": 148.12
-    },
-    "DEVYANI": {
-      "price": 120.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 159.66,
-      "low52w": 91.55
-    },
-    "ZYDUSLIFE": {
-      "price": 1333.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1357.1,
-      "low52w": 834.75
-    },
-    "INDUSTOWER": {
-      "price": 364.65,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 464.04,
-      "low52w": 355.55
-    },
-    "ASIANPAINT": {
-      "price": 2485.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2882.62,
-      "low52w": 2091.86
-    },
-    "WDC": {
-      "price": 346.2,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 799.19,
-      "low52w": 170.99
-    },
-    "UHS": {
-      "price": 191.9,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 242.74,
-      "low52w": 139.77
-    },
-    "VZ": {
-      "price": 50.31,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 50.88,
-      "low52w": 36.9
-    },
-    "BDX": {
-      "price": 208.64,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 221.66,
-      "low52w": 138.59
-    },
-    "OXY": {
-      "price": 52.33,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 66.49,
-      "low52w": 38.7
-    },
-    "CAG": {
-      "price": 12.91,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 19.37,
-      "low52w": 12.25
-    },
-    "EVRG": {
-      "price": 82.94,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 89.7,
-      "low52w": 69.06
-    },
-    "JBHT": {
-      "price": 220.5,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 298.64,
-      "low52w": 192.07
-    },
-    "SRE": {
-      "price": 78.63,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 98.69,
-      "low52w": 75.36
-    },
-    "ES": {
-      "price": 68.35,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 74.82,
-      "low52w": 61.27
-    },
-    "TXN": {
-      "price": 288.0,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 330.71,
-      "low52w": 169.74
-    },
-    "VRSN": {
-      "price": 337.28,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 343.88,
-      "low52w": 206.38
-    },
-    "SUPREMEIND": {
-      "price": 2950.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4031.06,
-      "low52w": 2877.5
-    },
-    "NOW": {
-      "price": 77.94,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 159.5,
-      "low52w": 74.24
-    },
-    "BAJAJ-AUTO": {
-      "price": 10359.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 12470.0,
-      "low52w": 8504.32
-    },
-    "HRL": {
-      "price": 18.39,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 26.03,
-      "low52w": 17.99
-    },
-    "ICICIB22": {
-      "price": 117.29,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 131.0,
-      "low52w": 104.35
-    },
-    "LMT": {
-      "price": 612.88,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 679.24,
-      "low52w": 463.76
-    },
-    "NWS": {
-      "price": 29.94,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 35.65,
-      "low52w": 25.32
-    },
-    "PETRONET": {
-      "price": 337.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 353.4,
-      "low52w": 227.53
-    },
-    "WELL": {
-      "price": 258.76,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 258.9,
-      "low52w": 178.92
-    },
-    "OIL": {
-      "price": 415.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 521.45,
-      "low52w": 387.95
-    },
-    "PPG": {
-      "price": 115.11,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 130.22,
-      "low52w": 94.29
-    },
-    "AVY": {
-      "price": 173.23,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 195.1,
-      "low52w": 150.02
-    },
-    "ZENSARTECH": {
-      "price": 554.45,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 732.1,
-      "low52w": 412.97
-    },
-    "TRIDENT": {
-      "price": 24.45,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 30.31,
-      "low52w": 20.15
-    },
-    "BAJAJFINSV": {
-      "price": 1817.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2118.5,
-      "low52w": 1595.64
-    },
-    "METROPOLIS": {
-      "price": 657.65,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 671.4,
-      "low52w": 410.71
-    },
-    "ITBEES": {
-      "price": 36.29,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 44.27,
-      "low52w": 28.55
-    },
-    "MMM": {
-      "price": 184.9,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 196.08,
-      "low52w": 137.44
-    },
-    "CMG": {
-      "price": 36.9,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 41.42,
-      "low52w": 27.31
-    },
-    "TSCO": {
-      "price": 34.78,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 54.85,
-      "low52w": 27.99
-    },
-    "TITAN": {
-      "price": 4800.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5186.7,
-      "low52w": 3812.49
-    },
-    "MTB": {
-      "price": 188.2,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 252.17,
-      "low52w": 183.48
-    },
-    "TER": {
-      "price": 222.03,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 487.41,
-      "low52w": 190.91
-    },
-    "HAVELLS": {
-      "price": 1042.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1502.59,
-      "low52w": 999.2
-    },
-    "RAYMOND": {
-      "price": 1122.6,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1423.8,
-      "low52w": 320.0
-    },
-    "BSE": {
-      "price": 4285.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4435.12,
-      "low52w": 2371.15
-    },
-    "HFCL": {
-      "price": 174.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 282.25,
-      "low52w": 59.76
-    },
-    "NIACL": {
-      "price": 137.06,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 242.6,
-      "low52w": 116.01
-    },
-    "RECLTD": {
-      "price": 278.35,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 376.84,
-      "low52w": 274.35
-    },
-    "PSUBNKBEES": {
-      "price": 102.19,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 112.25,
-      "low52w": 86.7
-    },
-    "NDSN": {
-      "price": 325.67,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 339.7,
-      "low52w": 236.45
-    },
-    "HSIC": {
-      "price": 85.85,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 92.18,
-      "low52w": 68.7
-    },
-    "CB": {
-      "price": 359.28,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 383.46,
-      "low52w": 292.57
-    },
-    "CNP": {
-      "price": 40.08,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 44.72,
-      "low52w": 36.15
-    },
-    "ADANIENT": {
-      "price": 2268.3,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 3245.0,
-      "low52w": 1752.22
-    },
-    "JUNIORBEES": {
-      "price": 777.08,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 823.97,
-      "low52w": 632.34
-    },
-    "STT": {
-      "price": 155.29,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 194.9,
-      "low52w": 114.2
-    },
-    "WM": {
-      "price": 238.51,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 248.94,
-      "low52w": 199.8
-    },
-    "GRMN": {
-      "price": 276.75,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 311.88,
-      "low52w": 194.49
-    },
-    "AFFLE": {
-      "price": 1545.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1829.1,
-      "low52w": 1251.3
-    },
-    "NFLX": {
-      "price": 63.01,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 108.95,
-      "low52w": 56.56
-    },
-    "SBILIFE": {
-      "price": 1747.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2129.04,
-      "low52w": 1607.7
-    },
-    "BEN": {
-      "price": 30.83,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 36.79,
-      "low52w": 21.81
-    },
-    "IGL": {
-      "price": 145.82,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 193.43,
-      "low52w": 125.63
-    },
-    "MCD": {
-      "price": 284.75,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 334.72,
-      "low52w": 227.61
-    },
-    "VRTX": {
-      "price": 514.13,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 571.75,
-      "low52w": 412.27
-    },
-    "ULTA": {
-      "price": 611.18,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 714.97,
-      "low52w": 443.6
-    },
-    "DRREDDY": {
-      "price": 1321.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1452.3,
-      "low52w": 1101.0
-    },
-    "DELHIVERY": {
-      "price": 459.6,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 524.0,
-      "low52w": 364.65
-    },
-    "TATAPOWER": {
-      "price": 322.6,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 462.04,
-      "low52w": 319.1
-    },
-    "MTCH": {
-      "price": 42.71,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 46.67,
-      "low52w": 28.34
-    },
-    "DOW": {
-      "price": 26.17,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 41.34,
-      "low52w": 21.77
-    },
-    "FIS": {
-      "price": 24.49,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 64.98,
-      "low52w": 22.41
-    },
-    "MPWR": {
-      "price": 1408.8,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1708.95,
-      "low52w": 901.81
-    },
-    "IRM": {
-      "price": 111.97,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 132.34,
-      "low52w": 76.68
-    },
-    "PSA": {
-      "price": 323.06,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 342.69,
-      "low52w": 246.76
-    },
-    "BIO": {
-      "price": 356.2,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 396.23,
-      "low52w": 236.73
-    },
-    "ACN": {
-      "price": 222.3,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 282.94,
-      "low52w": 115.82
-    },
-    "ANSS": {
-      "price": 8.91,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 17.81,
-      "low52w": 7.94
-    },
-    "KEY": {
-      "price": 17.88,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 23.6,
-      "low52w": 17.16
-    },
-    "GLENMARK": {
-      "price": 3330.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 3355.2,
-      "low52w": 1840.17
-    },
-    "AFL": {
-      "price": 114.92,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 130.56,
-      "low52w": 104.19
-    },
-    "TSLA": {
-      "price": 389.59,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 498.83,
-      "low52w": 297.38
-    },
-    "IDEA": {
-      "price": 10.83,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 15.79,
-      "low52w": 8.13
-    },
-    "THERMAX": {
-      "price": 2705.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5277.8,
-      "low52w": 2640.1
-    },
-    "PAYX": {
-      "price": 110.0,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 126.69,
-      "low52w": 82.65
-    },
-    "TFC": {
-      "price": 41.83,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 54.06,
-      "low52w": 39.75
-    },
-    "NXPI": {
-      "price": 260.88,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 335.94,
-      "low52w": 182.5
-    },
-    "POLICYBZR": {
-      "price": 1223.3,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1939.0,
-      "low52w": 916.0
-    },
-    "M&MFIN": {
-      "price": 256.25,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 415.0,
-      "low52w": 251.9
-    },
-    "DIVISLAB": {
-      "price": 12924.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 13039.0,
-      "low52w": 5624.31
-    },
-    "MAR": {
-      "price": 397.53,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 435.5,
-      "low52w": 305.96
-    },
-    "PVH": {
-      "price": 88.98,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 100.66,
-      "low52w": 59.52
-    },
-    "SUNPHARMA": {
-      "price": 2150.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2182.2,
-      "low52w": 1569.37
-    },
-    "MAZDOCK": {
-      "price": 1916.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2796.86,
-      "low52w": 1682.64
-    },
-    "HDFCAMC": {
-      "price": 2671.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2839.4,
-      "low52w": 2158.39
-    },
-    "TSN": {
-      "price": 62.59,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 67.7,
-      "low52w": 49.55
-    },
-    "CINF": {
-      "price": 178.54,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 195.72,
-      "low52w": 151.7
-    },
-    "HPQ": {
-      "price": 31.38,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 35.87,
-      "low52w": 16.74
-    },
-    "PFIZER": {
-      "price": 3642.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5173.07,
-      "low52w": 3589.0
-    },
-    "TXT": {
-      "price": 80.61,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 101.48,
-      "low52w": 71.85
-    },
-    "MCO": {
-      "price": 481.12,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 542.07,
-      "low52w": 398.74
-    },
-    "AWK": {
-      "price": 153.08,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 160.49,
-      "low52w": 118.91
-    },
-    "SJVN": {
-      "price": 63.82,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 86.98,
-      "low52w": 46.08
-    },
-    "DENORA": {
-      "price": 611.15,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 955.62,
-      "low52w": 556.25
-    },
-    "IGPL": {
-      "price": 463.1,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 607.08,
-      "low52w": 306.25
-    },
-    "SYK": {
-      "price": 292.49,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 386.02,
-      "low52w": 266.16
-    },
-    "ED": {
-      "price": 115.88,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 122.64,
-      "low52w": 93.92
-    },
-    "CZR": {
-      "price": 29.51,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 30.88,
-      "low52w": 17.86
-    },
-    "OTIS": {
-      "price": 70.62,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 92.9,
-      "low52w": 63.21
-    },
-    "TPR": {
-      "price": 124.18,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 163.6,
-      "low52w": 108.75
-    },
-    "J": {
-      "price": 145.8,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 161.62,
-      "low52w": 104.84
-    },
-    "INDIAMART": {
-      "price": 1465.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2245.84,
-      "low52w": 1446.4
-    },
-    "LLY": {
-      "price": 1322.45,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1475.25,
-      "low52w": 846.81
-    },
-    "IEX": {
-      "price": 230.43,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 243.03,
-      "low52w": 174.89
-    },
-    "GPPL": {
-      "price": 158.03,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 190.74,
-      "low52w": 134.94
-    },
-    "CIPLA": {
-      "price": 1513.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1594.9,
-      "low52w": 1154.87
-    },
-    "HDFCLIFE": {
-      "price": 587.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 777.13,
-      "low52w": 508.05
-    },
-    "GRSE": {
-      "price": 2195.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 3329.44,
-      "low52w": 1842.0
-    },
-    "DATAPATTNS": {
-      "price": 5270.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5321.0,
-      "low52w": 2126.36
-    },
-    "XRAY": {
-      "price": 7.57,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 14.76,
-      "low52w": 7.15
-    },
-    "ABBOTINDIA": {
-      "price": 26540.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 28940.0,
-      "low52w": 24574.94
-    },
-    "CI": {
-      "price": 262.57,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 316.21,
-      "low52w": 242.75
-    },
     "NTPC": {
-      "price": 317.9,
+      "price": 319.05,
       "currency": "INR",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-21",
       "high52w": 406.09,
       "low52w": 289.28
     },
-    "VTR": {
-      "price": 91.2,
+    "DOW": {
+      "price": 26.11,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 100.99,
-      "low52w": 72.49
+      "asOf": "2026-12-21",
+      "high52w": 41.34,
+      "low52w": 21.77
     },
-    "RELAXO": {
-      "price": 253.4,
+    "GPPL": {
+      "price": 160.66,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 449.63,
-      "low52w": 233.86
-    },
-    "SUZLON": {
-      "price": 31.02,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 60.45,
-      "low52w": 30.53
-    },
-    "CHD": {
-      "price": 110.66,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 115.5,
-      "low52w": 80.58
-    },
-    "GAIL": {
-      "price": 182.62,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 197.56,
-      "low52w": 130.38
-    },
-    "PNB": {
-      "price": 141.73,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 156.49,
-      "low52w": 95.72
-    },
-    "PHOENIXLTD": {
-      "price": 2227.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2564.7,
-      "low52w": 1463.66
-    },
-    "TECHM": {
-      "price": 950.75,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 978.9,
-      "low52w": 630.32
-    },
-    "TORNTPHARM": {
-      "price": 5105.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5319.5,
-      "low52w": 3662.56
-    },
-    "ACC": {
-      "price": 1029.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1794.42,
-      "low52w": 1017.1
-    },
-    "INDHOTEL": {
-      "price": 889.05,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 934.1,
-      "low52w": 562.49
-    },
-    "FINEORG": {
-      "price": 6351.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 6727.0,
-      "low52w": 3847.3
-    },
-    "CRL": {
-      "price": 347.48,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 379.63,
-      "low52w": 146.2
-    },
-    "KALYANKJIL": {
-      "price": 701.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 734.0,
-      "low52w": 325.72
-    },
-    "CVX": {
-      "price": 208.05,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 234.53,
-      "low52w": 143.47
-    },
-    "LNC": {
-      "price": 38.62,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 47.15,
-      "low52w": 31.06
-    },
-    "WHIRLPOOL": {
-      "price": 759.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1023.83,
-      "low52w": 706.0
-    },
-    "FOXA": {
-      "price": 73.15,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 75.68,
-      "low52w": 48.13
-    },
-    "REGN": {
-      "price": 1032.68,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 1068.0,
-      "low52w": 590.23
-    },
-    "FTV": {
-      "price": 64.49,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 68.88,
-      "low52w": 52.2
-    },
-    "BERGEPAINT": {
-      "price": 434.05,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 565.9,
-      "low52w": 388.17
-    },
-    "AON": {
-      "price": 323.03,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 380.5,
-      "low52w": 265.65
-    },
-    "EQT": {
-      "price": 48.0,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 67.62,
-      "low52w": 45.33
-    },
-    "CYIENT": {
-      "price": 1494.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1510.9,
-      "low52w": 742.68
-    },
-    "EASEMYTRIP": {
-      "price": 6.09,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 10.6,
-      "low52w": 5.1
-    },
-    "CL": {
-      "price": 95.93,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 101.81,
-      "low52w": 74.18
-    },
-    "ROL": {
-      "price": 37.97,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 65.06,
-      "low52w": 29.14
-    },
-    "ORLY": {
-      "price": 87.75,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 102.11,
-      "low52w": 82.59
-    },
-    "GOLDBEES": {
-      "price": 101.27,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 148.14,
-      "low52w": 99.88
-    },
-    "RMD": {
-      "price": 239.84,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 275.29,
-      "low52w": 179.26
-    },
-    "SAPPHIRE": {
-      "price": 194.49,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 265.4,
-      "low52w": 139.91
-    },
-    "LVS": {
-      "price": 35.1,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 65.94,
-      "low52w": 33.9
-    },
-    "ETSY": {
-      "price": 74.37,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 97.85,
-      "low52w": 44.0
-    },
-    "HAPPSTMNDS": {
-      "price": 282.75,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 488.89,
-      "low52w": 271.55
-    },
-    "XOM": {
-      "price": 158.56,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 187.32,
-      "low52w": 114.31
-    },
-    "TRMB": {
-      "price": 56.52,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CNC": {
-      "price": 63.57,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ETN": {
-      "price": 327.39,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ICICIGI": {
-      "price": 1655.4,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "WTW": {
-      "price": 351.39,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "RL": {
-      "price": 377.23,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AUTOIETF": {
-      "price": 29.05,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "AIAENG": {
-      "price": 3107.1,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CDNS": {
-      "price": 281.35,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ROK": {
-      "price": 395.26,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "WST": {
-      "price": 375.66,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ZBH": {
-      "price": 103.93,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ANET": {
-      "price": 224.47,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "EPAM": {
-      "price": 155.62,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ATUL": {
-      "price": 4828.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CEG": {
-      "price": 278.91,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AEP": {
-      "price": 124.64,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AMT": {
-      "price": 199.79,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AAVAS": {
-      "price": 1090.2,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "MEDANTA": {
-      "price": 1554.2,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "BAX": {
-      "price": 26.32,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "JNJ": {
-      "price": 255.89,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MA": {
-      "price": 668.28,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PEP": {
-      "price": 138.52,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ZTS": {
-      "price": 82.83,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "RELIANCE": {
-      "price": 1235.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "DLF": {
-      "price": 787.1,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "GOKEX": {
-      "price": 923.85,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "HINDUNILVR": {
-      "price": 2152.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "GLAXO": {
-      "price": 2752.4,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SBAC": {
-      "price": 188.52,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CMS": {
-      "price": 69.66,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MGM": {
-      "price": 32.63,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "HDFCSML250": {
-      "price": 179.41,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "JKHY": {
-      "price": 153.36,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "NAUKRI": {
-      "price": 1220.2,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "DUK": {
-      "price": 126.47,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "KHC": {
-      "price": 23.82,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "M&M": {
-      "price": 3478.2,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "DELTACORP": {
-      "price": 73.98,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "NCC": {
-      "price": 111.22,
-      "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 190.74,
+      "low52w": 134.94
     },
     "IBM": {
-      "price": 282.65,
+      "price": 281.44,
       "currency": "USD",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-21",
       "high52w": 327.83,
       "low52w": 196.41
     },
-    "LTFOODS": {
-      "price": 415.1,
+    "ISRG": {
+      "price": 429.9,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 603.88,
+      "low52w": 328.57
+    },
+    "FORTIS": {
+      "price": 893.75,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 1009.03,
+      "low52w": 704.95
     },
-    "SILVERBETA": {
-      "price": 138.6,
+    "ADANIENSOL": {
+      "price": 1269.7,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 1789.0,
+      "low52w": 803.1
     },
-    "COP": {
-      "price": 135.78,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "COO": {
-      "price": 58.19,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DHANUKA": {
-      "price": 844.1,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1245.6,
-      "low52w": 820.0
-    },
-    "RF": {
-      "price": 24.02,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 31.8,
-      "low52w": 23.17
-    },
-    "APA": {
-      "price": 41.28,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 52.96,
-      "low52w": 22.6
-    },
-    "RAILTEL": {
-      "price": 234.17,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 386.25,
-      "low52w": 220.06
-    },
-    "UNH": {
-      "price": 344.68,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 455.86,
-      "low52w": 251.34
-    },
-    "NI": {
-      "price": 42.94,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 48.55,
-      "low52w": 38.16
-    },
-    "WAB": {
-      "price": 283.98,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 307.63,
-      "low52w": 212.15
-    },
-    "HUM": {
-      "price": 427.66,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 462.87,
-      "low52w": 161.56
-    },
-    "INOXWIND": {
-      "price": 49.56,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 130.9,
-      "low52w": 47.67
-    },
-    "SETFNIF50": {
-      "price": 276.74,
+    "HDFCSML250": {
+      "price": 181.91,
       "currency": "INR",
       "asOf": "2026-12-17",
-      "high52w": 284.81,
-      "low52w": 234.87
+      "high52w": 189.83,
+      "low52w": 142.7
     },
-    "AMGN": {
-      "price": 468.37,
+    "NESTLEIND": {
+      "price": 1310.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1553.0,
+      "low52w": 1147.4
+    },
+    "FCX": {
+      "price": 51.53,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 488.53,
-      "low52w": 310.04
+      "asOf": "2026-12-21",
+      "high52w": 80.07,
+      "low52w": 45.39
     },
-    "MASPTOP50": {
-      "price": 86.74,
+    "EXIDEIND": {
+      "price": 401.0,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 148.9,
-      "low52w": 65.0
+      "asOf": "2026-12-21",
+      "high52w": 496.4,
+      "low52w": 285.63
     },
-    "AUROPHARMA": {
-      "price": 1962.1,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1978.0,
-      "low52w": 1101.83
-    },
-    "CSX": {
-      "price": 48.43,
+    "O": {
+      "price": 58.23,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 53.31,
-      "low52w": 34.38
+      "asOf": "2026-12-21",
+      "high52w": 65.63,
+      "low52w": 52.66
     },
-    "CLEAN": {
-      "price": 612.25,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 909.35,
-      "low52w": 606.6
-    },
-    "OBEROIRLTY": {
-      "price": 1762.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2002.3,
-      "low52w": 1386.27
-    },
-    "SAIL": {
-      "price": 153.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 206.99,
-      "low52w": 124.82
-    },
-    "GALAXYSURF": {
-      "price": 2121.3,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 2674.9,
-      "low52w": 1480.73
-    },
-    "XYL": {
-      "price": 96.73,
+    "DLTR": {
+      "price": 145.5,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 144.29,
-      "low52w": 87.01
+      "asOf": "2026-12-21",
+      "high52w": 156.99,
+      "low52w": 85.88
     },
-    "BPCL": {
-      "price": 296.05,
+    "GRASIM": {
+      "price": 3109.8,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 391.65,
-      "low52w": 266.6
+      "asOf": "2026-12-21",
+      "high52w": 3411.1,
+      "low52w": 2494.73
     },
-    "MCX": {
-      "price": 4000.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4178.9,
-      "low52w": 2057.76
-    },
-    "SLB": {
-      "price": 46.19,
+    "HWM": {
+      "price": 246.51,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 60.1,
-      "low52w": 36.71
+      "asOf": "2026-12-21",
+      "high52w": 309.78,
+      "low52w": 183.39
     },
-    "INVH": {
-      "price": 27.32,
+    "MEDANTA": {
+      "price": 1564.8,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1620.0,
+      "low52w": 955.66
+    },
+    "ES": {
+      "price": 68.85,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 30.55,
-      "low52w": 23.45
+      "asOf": "2026-12-21",
+      "high52w": 74.82,
+      "low52w": 61.27
     },
-    "ADBE": {
-      "price": 204.06,
+    "MCO": {
+      "price": 479.14,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 359.67,
-      "low52w": 190.12
+      "asOf": "2026-12-21",
+      "high52w": 542.07,
+      "low52w": 398.74
     },
-    "HEROMOTOCO": {
-      "price": 5276.5,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5937.0,
-      "low52w": 4603.78
-    },
-    "NIFTYBEES": {
-      "price": 290.45,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 298.99,
-      "low52w": 251.7
-    },
-    "TYL": {
-      "price": 408.39,
+    "ALB": {
+      "price": 84.24,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 469.97,
-      "low52w": 270.71
+      "asOf": "2026-12-21",
+      "high52w": 218.6,
+      "low52w": 75.96
     },
-    "DEEPAKNTR": {
-      "price": 1581.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1889.27,
-      "low52w": 1274.18
-    },
-    "KO": {
-      "price": 93.13,
+    "MRK": {
+      "price": 136.08,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 100.0,
-      "low52w": 65.62
+      "asOf": "2026-12-21",
+      "high52w": 155.01,
+      "low52w": 97.75
     },
-    "MRNA": {
-      "price": 245.18,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 282.5,
-      "low52w": 29.06
-    },
-    "SUNTV": {
-      "price": 558.45,
+    "TITAN": {
+      "price": 4742.0,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 713.85,
-      "low52w": 444.41
-    },
-    "LTTS": {
-      "price": 4709.8,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 4739.4,
-      "low52w": 2961.69
-    },
-    "CARTRADE": {
-      "price": 2517.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 3254.0,
-      "low52w": 1600.0
-    },
-    "MAXHEALTH": {
-      "price": 1130.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1167.9,
-      "low52w": 797.0
+      "asOf": "2026-12-21",
+      "high52w": 5186.7,
+      "low52w": 3812.49
     },
     "AZO": {
-      "price": 2942.25,
+      "price": 2932.51,
       "currency": "USD",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-21",
       "high52w": 3887.03,
       "low52w": 2730.65
     },
-    "MKC": {
-      "price": 46.26,
+    "EMR": {
+      "price": 162.6,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 70.38,
-      "low52w": 42.79
+      "asOf": "2026-12-21",
+      "high52w": 172.29,
+      "low52w": 121.3
     },
-    "GODREJCP": {
-      "price": 873.45,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1247.62,
-      "low52w": 772.52
-    },
-    "YATHARTH": {
-      "price": 1107.7,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1184.0,
-      "low52w": 537.93
-    },
-    "ODFL": {
-      "price": 168.31,
+    "MDLZ": {
+      "price": 62.71,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 251.24,
-      "low52w": 155.1
+      "asOf": "2026-12-21",
+      "high52w": 68.92,
+      "low52w": 49.9
+    },
+    "VOLTAS": {
+      "price": 1176.3,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1577.54,
+      "low52w": 930.5
+    },
+    "TSN": {
+      "price": 62.22,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 67.7,
+      "low52w": 49.55
+    },
+    "PAGEIND": {
+      "price": 30245.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 43403.88,
+      "low52w": 29382.89
+    },
+    "RAINBOW": {
+      "price": 1342.8,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1610.0,
+      "low52w": 1081.46
+    },
+    "PRU": {
+      "price": 108.96,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 127.27,
+      "low52w": 88.57
+    },
+    "DEEPAKNTR": {
+      "price": 1630.7,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1889.27,
+      "low52w": 1274.18
+    },
+    "LATENTVIEW": {
+      "price": 185.03,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 487.6,
+      "low52w": 176.15
+    },
+    "TECHM": {
+      "price": 952.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 978.9,
+      "low52w": 630.32
+    },
+    "WELL": {
+      "price": 255.56,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 259.14,
+      "low52w": 178.92
+    },
+    "DVA": {
+      "price": 161.62,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 247.49,
+      "low52w": 101.0
+    },
+    "AMAT": {
+      "price": 317.75,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 737.77,
+      "low52w": 254.67
+    },
+    "WDC": {
+      "price": 366.45,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 799.19,
+      "low52w": 170.99
+    },
+    "JIOFIN": {
+      "price": 204.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 305.29,
+      "low52w": 200.32
+    },
+    "IOC": {
+      "price": 144.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 184.96,
+      "low52w": 124.92
+    },
+    "PKG": {
+      "price": 227.71,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 262.59,
+      "low52w": 196.17
+    },
+    "APTV": {
+      "price": 37.59,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 88.93,
+      "low52w": 33.75
+    },
+    "TMO": {
+      "price": 721.57,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 727.07,
+      "low52w": 434.2
+    },
+    "MS": {
+      "price": 168.4,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 229.58,
+      "low52w": 150.24
+    },
+    "KMI": {
+      "price": 33.1,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 34.44,
+      "low52w": 25.59
+    },
+    "CFG": {
+      "price": 54.95,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 74.73,
+      "low52w": 52.53
+    },
+    "CENTURYPLY": {
+      "price": 614.55,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 857.85,
+      "low52w": 605.15
+    },
+    "DEVYANI": {
+      "price": 123.7,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 159.66,
+      "low52w": 91.55
+    },
+    "DLF": {
+      "price": 791.1,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 816.0,
+      "low52w": 483.33
+    },
+    "TATACHEM": {
+      "price": 651.35,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 841.91,
+      "low52w": 570.05
+    },
+    "AIG": {
+      "price": 75.28,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 85.05,
+      "low52w": 69.42
+    },
+    "WMT": {
+      "price": 121.66,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 134.57,
+      "low52w": 101.95
+    },
+    "ZENSARTECH": {
+      "price": 564.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 732.1,
+      "low52w": 412.97
     },
     "MKTX": {
       "price": 167.12,
       "currency": "USD",
       "asOf": "2026-12-21"
     },
-    "ADSK": {
-      "price": 220.12,
+    "MFSL": {
+      "price": 1426.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1892.5,
+      "low52w": 1172.6
+    },
+    "PIIND": {
+      "price": 1321.9,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 3382.28,
+      "low52w": 1270.0
+    },
+    "UNP": {
+      "price": 282.65,
       "currency": "USD",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-21",
+      "high52w": 313.05,
+      "low52w": 215.68
+    },
+    "CHD": {
+      "price": 110.34,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 115.5,
+      "low52w": 80.58
+    },
+    "DCMSHRIRAM": {
+      "price": 803.3,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1314.19,
+      "low52w": 786.1
+    },
+    "CAMS": {
+      "price": 743.75,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 834.21,
+      "low52w": 603.67
+    },
+    "NAUKRI": {
+      "price": 1237.2,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1387.57,
+      "low52w": 903.27
+    },
+    "PEP": {
+      "price": 136.83,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 164.65,
+      "low52w": 122.16
+    },
+    "TXN": {
+      "price": 299.03,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 330.71,
+      "low52w": 169.74
+    },
+    "DMART": {
+      "price": 3539.9,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 4644.0,
+      "low52w": 3102.3
+    },
+    "ALK": {
+      "price": 36.31,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 60.63,
+      "low52w": 32.33
+    },
+    "SUZLON": {
+      "price": 31.98,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 60.45,
+      "low52w": 30.53
+    },
+    "NCLH": {
+      "price": 19.24,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 25.13,
+      "low52w": 13.63
+    },
+    "HINDUNILVR": {
+      "price": 2175.3,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2431.57,
+      "low52w": 1741.68
+    },
+    "WAB": {
+      "price": 284.15,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 307.63,
+      "low52w": 212.15
+    },
+    "ACN": {
+      "price": 218.71,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 282.94,
+      "low52w": 115.82
+    },
+    "ADANIPORTS": {
+      "price": 1816.2,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1979.0,
+      "low52w": 1286.58
+    },
+    "GICRE": {
+      "price": 324.3,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 402.4,
+      "low52w": 308.0
+    },
+    "POONAWALLA": {
+      "price": 537.7,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 544.5,
+      "low52w": 361.2
+    },
+    "MHK": {
+      "price": 134.43,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 158.81,
+      "low52w": 92.99
+    },
+    "SYF": {
+      "price": 62.67,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 87.28,
+      "low52w": 58.81
+    },
+    "RTX": {
+      "price": 205.41,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 226.02,
+      "low52w": 168.87
+    },
+    "INFY": {
+      "price": 1115.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1653.52,
+      "low52w": 958.44
+    },
+    "BKR": {
+      "price": 48.08,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 69.59,
+      "low52w": 43.34
+    },
+    "RALLIS": {
+      "price": 177.97,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 294.63,
+      "low52w": 174.95
+    },
+    "BDX": {
+      "price": 207.25,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 221.66,
+      "low52w": 138.59
+    },
+    "CBRE": {
+      "price": 135.37,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 174.27,
+      "low52w": 121.44
+    },
+    "WMB": {
+      "price": 73.68,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 78.34,
+      "low52w": 56.75
+    },
+    "CL": {
+      "price": 94.53,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 101.81,
+      "low52w": 74.18
+    },
+    "MCD": {
+      "price": 281.54,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 334.72,
+      "low52w": 227.61
+    },
+    "NAZARA": {
+      "price": 393.2,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 435.25,
+      "low52w": 215.7
+    },
+    "STZ": {
+      "price": 132.95,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 164.86,
+      "low52w": 109.73
+    },
+    "SUNTV": {
+      "price": 574.4,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 713.85,
+      "low52w": 444.41
+    },
+    "HON": {
+      "price": 229.6,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 257.28,
+      "low52w": 196.36
+    },
+    "INTELLECT": {
+      "price": 503.65,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1058.8,
+      "low52w": 475.0
+    },
+    "GLAXO": {
+      "price": 2771.7,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 3120.7,
+      "low52w": 2088.1
+    },
+    "BANKBEES": {
+      "price": 657.52,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 676.64,
+      "low52w": 515.98
+    },
+    "BIKAJI": {
+      "price": 485.8,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 767.0,
+      "low52w": 446.1
+    },
+    "CPT": {
+      "price": 97.73,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 117.23,
+      "low52w": 92.58
+    },
+    "BAJAJHLDNG": {
+      "price": 11680.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 12899.0,
+      "low52w": 8433.72
+    },
+    "SBICARD": {
+      "price": 547.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 903.24,
+      "low52w": 519.05
+    },
+    "IRFC": {
+      "price": 76.38,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 133.7,
+      "low52w": 72.95
+    },
+    "DELTACORP": {
+      "price": 74.3,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 89.4,
+      "low52w": 47.9
+    },
+    "HAPPSTMNDS": {
+      "price": 283.45,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 488.89,
+      "low52w": 271.55
+    },
+    "POOL": {
+      "price": 199.62,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 271.08,
+      "low52w": 151.8
+    },
+    "SCHAEFFLER": {
+      "price": 3702.1,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 4445.0,
+      "low52w": 3420.0
+    },
+    "CAMPUS": {
+      "price": 212.23,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 282.81,
+      "low52w": 182.15
+    },
+    "VMC": {
+      "price": 279.1,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 328.59,
+      "low52w": 236.59
+    },
+    "TORNTPOWER": {
+      "price": 1163.4,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1817.8,
+      "low52w": 1131.7
+    },
+    "PM": {
+      "price": 180.68,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 214.35,
+      "low52w": 149.1
+    },
+    "CEG": {
+      "price": 280.73,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 376.25,
+      "low52w": 225.43
+    },
+    "CNC": {
+      "price": 64.15,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 78.08,
+      "low52w": 31.63
+    },
+    "RPOWER": {
+      "price": 15.46,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 38.7,
+      "low52w": 15.11
+    },
+    "CRM": {
+      "price": 155.35,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 267.05,
+      "low52w": 145.65
+    },
+    "ADM": {
+      "price": 61.19,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 88.09,
+      "low52w": 55.63
+    },
+    "BHARATFORG": {
+      "price": 1880.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2295.0,
+      "low52w": 1318.29
+    },
+    "ADANIPOWER": {
+      "price": 186.83,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 254.2,
+      "low52w": 128.1
+    },
+    "BMY": {
+      "price": 55.75,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 67.94,
+      "low52w": 50.43
+    },
+    "TDG": {
+      "price": 1279.04,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 1463.03,
+      "low52w": 1071.25
+    },
+    "VFC": {
+      "price": 17.6,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 22.3,
+      "low52w": 12.4
+    },
+    "BRITANNIA": {
+      "price": 4837.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 6168.27,
+      "low52w": 4499.9
+    },
+    "SRF": {
+      "price": 2641.8,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 3131.26,
+      "low52w": 2178.3
+    },
+    "LAURUSLABS": {
+      "price": 2690.6,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2860.0,
+      "low52w": 916.65
+    },
+    "NETWORK18": {
+      "price": 23.19,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 44.6,
+      "low52w": 22.22
+    },
+    "DGX": {
+      "price": 268.34,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 274.88,
+      "low52w": 168.35
+    },
+    "HONAUT": {
+      "price": 28640.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 41495.0,
+      "low52w": 26146.07
+    },
+    "V": {
+      "price": 432.7,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 441.49,
+      "low52w": 292.2
+    },
+    "MTD": {
+      "price": 1683.13,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 1806.58,
+      "low52w": 1023.05
+    },
+    "ORLY": {
+      "price": 86.64,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 102.11,
+      "low52w": 82.59
+    },
+    "ZBRA": {
+      "price": 327.53,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 392.78,
+      "low52w": 199.05
+    },
+    "EBAY": {
+      "price": 99.05,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 127.37,
+      "low52w": 77.1
+    },
+    "DOV": {
+      "price": 197.36,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 235.19,
+      "low52w": 183.53
+    },
+    "INDIAMART": {
+      "price": 1479.2,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2245.84,
+      "low52w": 1446.4
+    },
+    "GRSE": {
+      "price": 2196.7,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 3329.44,
+      "low52w": 1842.0
+    },
+    "PEG": {
+      "price": 73.77,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 84.65,
+      "low52w": 65.56
+    },
+    "NATCOPHARM": {
+      "price": 853.75,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1222.88,
+      "low52w": 772.42
+    },
+    "IT": {
+      "price": 170.57,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 255.64,
+      "low52w": 124.25
+    },
+    "ADSK": {
+      "price": 215.97,
+      "currency": "USD",
+      "asOf": "2026-12-21",
       "high52w": 303.79,
       "low52w": 185.5
     },
-    "MAA": {
-      "price": 119.23,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 140.87,
-      "low52w": 111.71
-    },
-    "CONCOR": {
-      "price": 405.8,
+    "VGUARD": {
+      "price": 284.95,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 540.31,
-      "low52w": 393.85
+      "asOf": "2026-12-21",
+      "high52w": 354.76,
+      "low52w": 252.45
     },
-    "LOWVOLIETF": {
-      "price": 22.66,
+    "JSWSTEEL": {
+      "price": 1300.5,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 26.81,
-      "low52w": 19.84
+      "asOf": "2026-12-21",
+      "high52w": 1370.0,
+      "low52w": 1071.55
     },
-    "LUMN": {
-      "price": 5.18,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PFE": {
-      "price": 26.29,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "WHR": {
-      "price": 21.54,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "NAZARA": {
-      "price": 374.95,
+    "HDFCAMC": {
+      "price": 2729.4,
       "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "WIPRO": {
-      "price": 189.35,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "HDFCBANK": {
-      "price": 864.7,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "NWL": {
-      "price": 5.24,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MUTHOOTFIN": {
-      "price": 2425.3,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "MGL": {
-      "price": 1114.8,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "BATAINDIA": {
-      "price": 584.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "PEG": {
-      "price": 74.27,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "LODHA": {
-      "price": 1263.7,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SUDARSCHEM": {
-      "price": 1150.1,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CUMMINSIND": {
-      "price": 4258.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "AMD": {
-      "price": 467.55,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SONACOMS": {
-      "price": 965.95,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "MONIFTY500": {
-      "price": 24.3,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "HST": {
-      "price": 23.94,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PAYC": {
-      "price": 246.38,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PVRINOX": {
-      "price": 1640.8,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "WMB": {
-      "price": 73.5,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "UPL": {
-      "price": 489.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "IDXX": {
-      "price": 723.52,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "TTWO": {
-      "price": 209.79,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SNA": {
-      "price": 347.07,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "TANLA": {
-      "price": 557.6,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "GTLINFRA": {
-      "price": 0.98,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "MOS": {
-      "price": 21.66,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "HOMEFIRST": {
-      "price": 900.4,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "IT": {
-      "price": 172.4,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PHM": {
-      "price": 112.74,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ZBRA": {
-      "price": 322.57,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "GPC": {
-      "price": 117.15,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CHTR": {
-      "price": 173.59,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "FANG": {
-      "price": 173.35,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "GM": {
-      "price": 89.21,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "LYB": {
-      "price": 47.53,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "BHEL": {
-      "price": 447.55,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "LALPATHLAB": {
-      "price": 1937.2,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "IVZ": {
-      "price": 27.6,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "KIMS": {
-      "price": 768.35,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "NMDC": {
-      "price": 65.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "MOTILALOFS": {
-      "price": 1299.7,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "GNFC": {
-      "price": 417.85,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SYY": {
-      "price": 77.18,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "FTNT": {
-      "price": 195.54,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "APH": {
-      "price": 76.85,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "LIQUIDBEES": {
-      "price": 1000.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "IDFCFIRSTB": {
-      "price": 81.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "META": {
-      "price": 734.53,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "JIOFIN": {
-      "price": 201.78,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "BIIB": {
-      "price": 299.29,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "OMC": {
-      "price": 88.91,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "GIS": {
-      "price": 30.48,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "NRG": {
-      "price": 106.55,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SWK": {
-      "price": 99.77,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PGR": {
-      "price": 225.95,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "NSC": {
-      "price": 323.59,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "BAJFINANCE": {
-      "price": 1067.7,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "PNW": {
-      "price": 99.43,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "KMB": {
-      "price": 102.37,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "BAJAJHLDNG": {
-      "price": 11533.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "COF": {
-      "price": 168.5,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "IPCALAB": {
-      "price": 1825.9,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SNPS": {
-      "price": 422.06,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SWKS": {
-      "price": 78.63,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CRM": {
-      "price": 153.47,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "D": {
-      "price": 66.14,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ABCAPITAL": {
-      "price": 399.6,
-      "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 2839.4,
+      "low52w": 2158.39
     },
     "STLTECH": {
-      "price": 540.3,
+      "price": 536.05,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 1051.1,
+      "low52w": 84.6
     },
-    "TAJGVK": {
-      "price": 288.1,
+    "PFIZER": {
+      "price": 3704.8,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 5173.07,
+      "low52w": 3589.0
+    },
+    "AWK": {
+      "price": 151.5,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 160.49,
+      "low52w": 118.91
+    },
+    "ADANIGREEN": {
+      "price": 1094.7,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1631.5,
+      "low52w": 765.0
+    },
+    "DIVISLAB": {
+      "price": 12600.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 13039.0,
+      "low52w": 5624.31
+    },
+    "FLUOROCHEM": {
+      "price": 5543.9,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 5750.0,
+      "low52w": 2914.67
+    },
+    "SYY": {
+      "price": 77.07,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 89.92,
+      "low52w": 67.26
+    },
+    "PPG": {
+      "price": 115.28,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 130.22,
+      "low52w": 94.29
+    },
+    "TRENT": {
+      "price": 3235.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 4332.0,
+      "low52w": 2180.44
+    },
+    "NYKAA": {
+      "price": 383.65,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 387.0,
+      "low52w": 232.0
+    },
+    "BIIB": {
+      "price": 297.38,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 310.84,
+      "low52w": 160.36
+    },
+    "SILVERBEES": {
+      "price": 142.43,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 360.0,
+      "low52w": 136.62
+    },
+    "MAZDOCK": {
+      "price": 1904.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2796.86,
+      "low52w": 1682.64
+    },
+    "SBUX": {
+      "price": 103.44,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 112.12,
+      "low52w": 81.06
+    },
+    "EMAMILTD": {
+      "price": 408.6,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 527.14,
+      "low52w": 352.67
+    },
+    "HUDCO": {
+      "price": 150.78,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 230.31,
+      "low52w": 140.68
+    },
+    "GS": {
+      "price": 820.7,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 1141.6,
+      "low52w": 768.19
+    },
+    "ALPHA": {
+      "price": 51.98,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 55.59,
+      "low52w": 42.0
+    },
+    "THERMAX": {
+      "price": 2709.1,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 5277.8,
+      "low52w": 2640.1
+    },
+    "LICI": {
+      "price": 407.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 448.8,
+      "low52w": 352.49
+    },
+    "MASPTOP50": {
+      "price": 88.75,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 148.9,
+      "low52w": 65.0
+    },
+    "TRMB": {
+      "price": 56.29,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 82.29,
+      "low52w": 47.92
+    },
+    "MOLOWVOL": {
+      "price": 36.71,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 43.07,
+      "low52w": 32.84
+    },
+    "GOOGL": {
+      "price": 290.16,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 407.79,
+      "low52w": 259.0
+    },
+    "HAL": {
+      "price": 5762.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 5965.0,
+      "low52w": 3472.06
+    },
+    "SBAC": {
+      "price": 188.45,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 220.13,
+      "low52w": 155.57
+    },
+    "DENORA": {
+      "price": 614.45,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 955.62,
+      "low52w": 556.25
+    },
+    "AMBER": {
+      "price": 6425.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 8974.0,
+      "low52w": 5400.5
+    },
+    "TDY": {
+      "price": 675.84,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 697.67,
+      "low52w": 509.16
+    },
+    "LUPIN": {
+      "price": 2168.7,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2529.5,
+      "low52w": 1892.9
+    },
+    "XRAY": {
+      "price": 7.64,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 14.76,
+      "low52w": 7.15
+    },
+    "BLK": {
+      "price": 1117.8,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 1235.84,
+      "low52w": 903.01
+    },
+    "JUNIORBEES": {
+      "price": 787.55,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 823.97,
+      "low52w": 632.34
+    },
+    "SHREECEM": {
+      "price": 22445.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 28017.18,
+      "low52w": 21355.0
+    },
+    "GE": {
+      "price": 349.22,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 388.25,
+      "low52w": 268.17
+    },
+    "AXP": {
+      "price": 299.53,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 382.81,
+      "low52w": 286.0
+    },
+    "HAS": {
+      "price": 105.07,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 123.88,
+      "low52w": 74.19
+    },
+    "CB": {
+      "price": 355.37,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 383.46,
+      "low52w": 292.57
+    },
+    "GODREJPROP": {
+      "price": 1815.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2180.0,
+      "low52w": 1427.1
+    },
+    "INTC": {
+      "price": 59.2,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AIAENG": {
+      "price": 3136.0,
       "currency": "INR",
       "asOf": "2026-12-21"
     },
-    "AMAT": {
-      "price": 294.66,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DAL": {
-      "price": 81.82,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "BANKBEES": {
-      "price": 650.04,
+    "MGL": {
+      "price": 1119.3,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "GLOBUSSPR": {
-      "price": 665.25,
+    "POWERMECH": {
+      "price": 2417.6,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "MID150BEES": {
-      "price": 232.35,
+    "EXPD": {
+      "price": 199.27,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PH": {
+      "price": 946.02,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BKNG": {
+      "price": 151.25,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AWL": {
+      "price": 156.92,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "MAS": {
-      "price": 77.51,
+    "EMN": {
+      "price": 55.48,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 79.31,
+      "low52w": 53.25
     },
-    "CHRW": {
-      "price": 144.61,
+    "PRINCEPIPE": {
+      "price": 252.2,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 325.9,
+      "low52w": 204.28
+    },
+    "ZTS": {
+      "price": 81.68,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 130.12,
+      "low52w": 68.31
+    },
+    "MAPMYINDIA": {
+      "price": 778.85,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1747.37,
+      "low52w": 711.45
+    },
+    "AVGO": {
+      "price": 399.79,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 492.41,
+      "low52w": 277.49
+    },
+    "PNC": {
+      "price": 200.17,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 256.6,
+      "low52w": 188.7
+    },
+    "ICICIB22": {
+      "price": 117.7,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 131.0,
+      "low52w": 104.35
+    },
+    "HUM": {
+      "price": 439.91,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 462.87,
+      "low52w": 161.56
+    },
+    "STT": {
+      "price": 155.83,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 194.9,
+      "low52w": 114.2
+    },
+    "KHC": {
+      "price": 23.54,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 27.21,
+      "low52w": 20.02
+    },
+    "CNP": {
+      "price": 39.88,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 44.72,
+      "low52w": 36.15
     },
     "ESS": {
-      "price": 274.35,
+      "price": 271.48,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 300.48,
+      "low52w": 231.64
     },
-    "DXCM": {
-      "price": 80.36,
+    "IREDA": {
+      "price": 112.93,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 147.71,
+      "low52w": 98.78
+    },
+    "CUMMINSIND": {
+      "price": 4331.1,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 6049.82,
+      "low52w": 3833.72
+    },
+    "BAJFINANCE": {
+      "price": 1085.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1176.4,
+      "low52w": 783.09
+    },
+    "PCG": {
+      "price": 14.69,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 18.97,
+      "low52w": 11.77
+    },
+    "PWR": {
+      "price": 662.64,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 788.49,
+      "low52w": 408.15
+    },
+    "IEX": {
+      "price": 232.15,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 243.03,
+      "low52w": 174.89
+    },
+    "GOLD360": {
+      "price": 121.85,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 158.2,
+      "low52w": 116.05
+    },
+    "CPB": {
+      "price": 19.77,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 28.61,
+      "low52w": 18.6
+    },
+    "EFX": {
+      "price": 168.62,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 225.92,
+      "low52w": 136.59
+    },
+    "PNR": {
+      "price": 65.63,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 107.76,
+      "low52w": 50.88
+    },
+    "SILVERBETA": {
+      "price": 138.6,
+      "currency": "INR",
+      "asOf": "2026-12-22",
+      "high52w": 379.66,
+      "low52w": 138.02
+    },
+    "LLOYDSME": {
+      "price": 1530.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ITW": {
+      "price": 274.73,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 299.98,
+      "low52w": 239.04
+    },
+    "INOXWIND": {
+      "price": 48.35,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 130.9,
+      "low52w": 47.67
+    },
+    "MAS": {
+      "price": 77.24,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 88.6,
+      "low52w": 57.41
+    },
+    "QCOM": {
+      "price": 165.15,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 256.14,
+      "low52w": 120.22
+    },
+    "MCX": {
+      "price": 4054.2,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 4178.9,
+      "low52w": 2057.76
+    },
+    "BA": {
+      "price": 161.18,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 254.35,
+      "low52w": 147.97
+    },
+    "MOTILALOFS": {
+      "price": 1309.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1330.0,
+      "low52w": 614.9
+    },
+    "POLYCAB": {
+      "price": 7350.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 10126.0,
+      "low52w": 6631.53
+    },
+    "XYL": {
+      "price": 96.11,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 144.29,
+      "low52w": 87.01
     },
     "EBBETF0431": {
       "price": 1428.43,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-22",
+      "high52w": 1477.14,
+      "low52w": 1372.83
     },
-    "BHARTIARTL": {
-      "price": 1990.0,
+    "JUBLFOOD": {
+      "price": 430.0,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 575.81,
+      "low52w": 397.3
     },
-    "PARAS": {
-      "price": 1642.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "LYV": {
-      "price": 193.48,
+    "CDNS": {
+      "price": 322.41,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 416.69,
+      "low52w": 262.75
     },
-    "NKE": {
-      "price": 32.3,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "KPITTECH": {
-      "price": 559.1,
+    "OIL": {
+      "price": 425.5,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 521.45,
+      "low52w": 387.95
+    },
+    "ALL": {
+      "price": 257.79,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 280.0,
+      "low52w": 187.64
+    },
+    "FEDERALBNK": {
+      "price": 336.8,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 378.05,
+      "low52w": 241.48
+    },
+    "KO": {
+      "price": 92.78,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 100.0,
+      "low52w": 65.62
+    },
+    "PARA": {
+      "price": 2.45,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 39200.0,
+      "low52w": 1.4
+    },
+    "T": {
+      "price": 23.57,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 28.43,
+      "low52w": 19.41
+    },
+    "SUDARSCHEM": {
+      "price": 1117.4,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1347.0,
+      "low52w": 723.17
+    },
+    "CIPLA": {
+      "price": 1525.6,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1594.9,
+      "low52w": 1154.87
+    },
+    "WTW": {
+      "price": 348.54,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 361.84,
+      "low52w": 238.94
+    },
+    "TFC": {
+      "price": 41.87,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 54.06,
+      "low52w": 39.75
+    },
+    "ACC": {
+      "price": 1050.4,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1794.42,
+      "low52w": 1017.1
+    },
+    "NDAQ": {
+      "price": 112.27,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 117.92,
+      "low52w": 76.08
     },
     "EL": {
-      "price": 102.89,
+      "price": 104.33,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 120.01,
+      "low52w": 65.54
+    },
+    "TORNTPHARM": {
+      "price": 5124.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 5319.5,
+      "low52w": 3662.56
+    },
+    "MOH": {
+      "price": 220.09,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 244.89,
+      "low52w": 121.06
+    },
+    "FINEORG": {
+      "price": 6450.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 6727.0,
+      "low52w": 3847.3
     },
     "FDX": {
-      "price": 304.37,
+      "price": 303.07,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 342.73,
+      "low52w": 228.15
     },
-    "NUE": {
-      "price": 267.4,
+    "PG": {
+      "price": 173.06,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 178.24,
+      "low52w": 133.74
     },
-    "BIOCON": {
-      "price": 432.2,
+    "DXC": {
+      "price": 14.57,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 16.38,
+      "low52w": 7.9
+    },
+    "AIIL": {
+      "price": 513.35,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 683.0,
+      "low52w": 400.0
     },
-    "GE": {
-      "price": 347.62,
+    "CI": {
+      "price": 260.63,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 316.21,
+      "low52w": 242.75
+    },
+    "KOTAKBANK": {
+      "price": 522.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 537.05,
+      "low52w": 344.9
+    },
+    "PNW": {
+      "price": 98.85,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 109.2,
+      "low52w": 83.24
     },
     "PSX": {
-      "price": 250.41,
+      "price": 248.6,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 297.86,
+      "low52w": 123.92
     },
-    "ISRG": {
-      "price": 431.33,
+    "ROK": {
+      "price": 398.02,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 494.05,
+      "low52w": 344.15
     },
-    "PTC": {
-      "price": 196.92,
+    "VRSK": {
+      "price": 206.69,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 224.94,
+      "low52w": 154.73
     },
-    "TCS": {
-      "price": 2533.0,
+    "JSL": {
+      "price": 714.6,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 879.22,
+      "low52w": 649.53
     },
-    "AWL": {
-      "price": 153.84,
+    "APOLLOHOSP": {
+      "price": 9596.0,
       "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "JPPOWER": {
-      "price": 10.99,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "TIINDIA": {
-      "price": 2014.9,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CTSH": {
-      "price": 59.83,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SOBHA": {
-      "price": 1272.1,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "YESBANK": {
-      "price": 18.32,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "LDOS": {
-      "price": 139.01,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MS": {
-      "price": 166.38,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AAPL": {
-      "price": 341.2,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SYF": {
-      "price": 62.47,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "TATAELXSI": {
-      "price": 3775.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "DABUR": {
-      "price": 377.75,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "KMX": {
-      "price": 59.53,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ADANIENSOL": {
-      "price": 1265.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "GOLD360": {
-      "price": 119.65,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "TATACONSUM": {
-      "price": 1134.1,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "BRIGADE": {
-      "price": 551.95,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "ORCL": {
-      "price": 116.61,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ATO": {
-      "price": 164.51,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "URI": {
-      "price": 1095.96,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "YUM": {
-      "price": 163.18,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CDSL": {
-      "price": 1383.2,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "NTRS": {
-      "price": 153.82,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CSCO": {
-      "price": 129.72,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "GLW": {
-      "price": 105.82,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CHALET": {
-      "price": 920.3,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CAH": {
-      "price": 273.75,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "IFF": {
-      "price": 78.66,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "EXC": {
-      "price": 43.56,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CCL": {
-      "price": 30.73,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PNC": {
-      "price": 199.52,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "BEL": {
-      "price": 426.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "ABSLNN50ET": {
-      "price": 75.89,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "QCOM": {
-      "price": 159.52,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MCHP": {
-      "price": 64.78,
-      "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 9720.0,
+      "low52w": 6679.85
     },
     "STARHEALTH": {
-      "price": 636.65,
+      "price": 632.2,
       "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "ABBV": {
-      "price": 288.75,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "FAST": {
-      "price": 51.12,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "JPM": {
-      "price": 306.05,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "VLO": {
-      "price": 363.64,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "GOOG": {
-      "price": 284.09,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "NETWORK18": {
-      "price": 22.62,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "MCK": {
-      "price": 1072.34,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "GWW": {
-      "price": 1413.73,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AIG": {
-      "price": 75.75,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "FISV": {
-      "price": 48.71,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "HBAN": {
-      "price": 13.2,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "HATSUN": {
-      "price": 1031.6,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1349.7,
-      "low52w": 846.17
-    },
-    "PRESTIGE": {
-      "price": 1654.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1891.9,
-      "low52w": 1088.63
+      "asOf": "2026-12-21",
+      "high52w": 646.0,
+      "low52w": 416.55
     },
     "HEALTHIETF": {
       "price": 196.36,
@@ -9097,1224 +7024,2949 @@
       "high52w": 200.0,
       "low52w": 138.65
     },
-    "GRASIM": {
-      "price": 3061.5,
+    "FOXA": {
+      "price": 71.76,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 75.68,
+      "low52w": 48.13
+    },
+    "GM": {
+      "price": 91.43,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 93.49,
+      "low52w": 69.98
+    },
+    "USB": {
+      "price": 52.62,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 65.47,
+      "low52w": 48.92
+    },
+    "AMBUJACEM": {
+      "price": 324.25,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 570.28,
+      "low52w": 315.5
+    },
+    "LICHSGFIN": {
+      "price": 549.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 625.8,
+      "low52w": 449.87
+    },
+    "MARUTI": {
+      "price": 13639.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 17197.29,
+      "low52w": 10985.0
+    },
+    "PCAR": {
+      "price": 103.51,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 136.0,
+      "low52w": 98.0
+    },
+    "GWW": {
+      "price": 1421.31,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 1518.78,
+      "low52w": 988.75
+    },
+    "AJG": {
+      "price": 280.4,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 297.22,
+      "low52w": 189.15
+    },
+    "SPGI": {
+      "price": 465.43,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 517.78,
+      "low52w": 357.79
+    },
+    "DHR": {
+      "price": 238.5,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 241.35,
+      "low52w": 160.31
+    },
+    "JPM": {
+      "price": 305.93,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 364.68,
+      "low52w": 275.06
+    },
+    "TRGP": {
+      "price": 308.51,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 316.71,
+      "low52w": 170.36
+    },
+    "INDUSINDBK": {
+      "price": 995.65,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1077.85,
+      "low52w": 749.29
+    },
+    "RRKABEL": {
+      "price": 1612.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2973.88,
+      "low52w": 1273.83
+    },
+    "PERSISTENT": {
+      "price": 6330.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 6552.65,
+      "low52w": 4229.81
+    },
+    "COFORGE": {
+      "price": 2309.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2339.9,
+      "low52w": 1005.76
+    },
+    "SILVERADD": {
+      "price": 13.74,
       "currency": "INR",
       "asOf": "2026-12-22",
-      "high52w": 3411.1,
-      "low52w": 2494.73
+      "high52w": 39.0,
+      "low52w": 13.68
     },
-    "INTC": {
-      "price": 55.72,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 142.35,
-      "low52w": 34.95
+    "MID150BEES": {
+      "price": 235.66,
+      "currency": "INR",
+      "asOf": "2026-12-17",
+      "high52w": 239.82,
+      "low52w": 217.94
     },
-    "NYKAA": {
-      "price": 382.0,
+    "CONSUMBEES": {
+      "price": 136.35,
       "currency": "INR",
       "asOf": "2026-12-22",
-      "high52w": 387.0,
-      "low52w": 232.0
+      "high52w": 141.9,
+      "low52w": 114.0
     },
-    "GILD": {
-      "price": 161.88,
+    "IFF": {
+      "price": 79.08,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 178.76,
-      "low52w": 114.22
+      "asOf": "2026-12-21",
+      "high52w": 94.79,
+      "low52w": 64.39
     },
-    "JUBLFOOD": {
-      "price": 419.1,
+    "OMC": {
+      "price": 87.5,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 95.7,
+      "low52w": 63.72
+    },
+    "CCI": {
+      "price": 89.96,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 92.34,
+      "low52w": 64.51
+    },
+    "DD": {
+      "price": 150.61,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 162.6,
+      "low52w": 118.61
+    },
+    "TTWO": {
+      "price": 209.97,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 265.94,
+      "low52w": 183.86
+    },
+    "MRNA": {
+      "price": 245.66,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 282.5,
+      "low52w": 29.06
+    },
+    "LIN": {
+      "price": 500.5,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 544.73,
+      "low52w": 415.16
+    },
+    "AUROPHARMA": {
+      "price": 1939.2,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 575.81,
-      "low52w": 397.3
+      "asOf": "2026-12-21",
+      "high52w": 1978.0,
+      "low52w": 1101.83
     },
-    "TIMKEN": {
-      "price": 3102.2,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CPT": {
-      "price": 98.83,
+    "VTR": {
+      "price": 90.31,
       "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MSI": {
-      "price": 566.23,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "POOL": {
-      "price": 198.99,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "COROMANDEL": {
-      "price": 2025.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "ICICIBANK": {
-      "price": 1620.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "BA": {
-      "price": 160.84,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MNST": {
-      "price": 44.05,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PKG": {
-      "price": 228.64,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "WRB": {
-      "price": 73.85,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "LICI": {
-      "price": 410.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 100.99,
+      "low52w": 72.49
     },
     "AMCR": {
-      "price": 40.76,
+      "price": 40.6,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 48.98,
+      "low52w": 34.63
     },
-    "WYNN": {
-      "price": 80.38,
+    "PGR": {
+      "price": 224.52,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 241.02,
+      "low52w": 189.02
     },
-    "AVGO": {
-      "price": 386.06,
+    "EQT": {
+      "price": 46.35,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 67.62,
+      "low52w": 45.33
     },
-    "ADANIPOWER": {
-      "price": 186.78,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "LW": {
-      "price": 49.81,
+    "ARE": {
+      "price": 39.38,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 57.21,
+      "low52w": 37.4
     },
-    "NHPC": {
-      "price": 77.1,
+    "SBIN": {
+      "price": 1083.0,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 1212.84,
+      "low52w": 933.9
     },
-    "TATASTEEL": {
-      "price": 159.6,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "IIFL": {
-      "price": 444.1,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "RHI": {
-      "price": 35.31,
+    "VRTX": {
+      "price": 524.14,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 571.75,
+      "low52w": 412.27
     },
-    "SKFINDIA": {
-      "price": 1373.7,
+    "RATEGAIN": {
+      "price": 543.95,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 1050.0,
+      "low52w": 437.0
     },
-    "ANGELONE": {
-      "price": 378.3,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CME": {
-      "price": 316.79,
+    "JNJ": {
+      "price": 254.43,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 288.81,
+      "low52w": 196.75
     },
-    "BDL": {
-      "price": 1137.5,
+    "MAFANG": {
+      "price": 239.23,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-17",
+      "high52w": 307.49,
+      "low52w": 149.74
     },
-    "APTV": {
-      "price": 37.04,
+    "TER": {
+      "price": 244.31,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 487.41,
+      "low52w": 190.91
     },
-    "EW": {
-      "price": 106.29,
+    "ANSS": {
+      "price": 8.29,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 17.81,
+      "low52w": 7.94
     },
-    "PAGEIND": {
-      "price": 29900.0,
+    "FTNT": {
+      "price": 195.13,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 197.4,
+      "low52w": 73.55
+    },
+    "MPHASIS": {
+      "price": 2417.9,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 2897.32,
+      "low52w": 1960.44
     },
-    "LAURUSLABS": {
-      "price": 2860.0,
+    "MOTHERSON": {
+      "price": 164.79,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 174.98,
+      "low52w": 102.64
     },
-    "MET": {
-      "price": 90.22,
+    "DIXON": {
+      "price": 12740.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 14988.47,
+      "low52w": 9592.62
+    },
+    "RELINFRA": {
+      "price": 56.96,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 173.2,
+      "low52w": 42.56
+    },
+    "LTFOODS": {
+      "price": 430.1,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NRG": {
+      "price": 109.08,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 187.78,
+      "low52w": 79.65
+    },
+    "ODFL": {
+      "price": 169.46,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 251.24,
+      "low52w": 155.1
+    },
+    "BERGEPAINT": {
+      "price": 439.25,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 565.9,
+      "low52w": 388.17
+    },
+    "TIMKEN": {
+      "price": 3107.6,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 3921.83,
+      "low52w": 2687.9
+    },
+    "CAG": {
+      "price": 12.82,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 19.37,
+      "low52w": 12.25
     },
     "AMZN": {
-      "price": 271.22,
+      "price": 269.62,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 287.2,
+      "low52w": 196.0
     },
-    "ADP": {
-      "price": 311.59,
+    "PVH": {
+      "price": 88.19,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 100.66,
+      "low52w": 59.52
     },
-    "CMI": {
-      "price": 440.28,
+    "SCHW": {
+      "price": 94.04,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21",
+      "high52w": 114.13,
+      "low52w": 83.42
     },
-    "GODREJPROP": {
-      "price": 1790.6,
+    "TRV": {
+      "price": 379.08,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 416.71,
+      "low52w": 264.19
+    },
+    "DABUR": {
+      "price": 387.25,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 522.31,
+      "low52w": 351.04
+    },
+    "GODREJCP": {
+      "price": 876.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 1247.62,
+      "low52w": 772.52
+    },
+    "COST": {
+      "price": 1030.56,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 1118.45,
+      "low52w": 818.83
+    },
+    "DLR": {
+      "price": 172.42,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 204.49,
+      "low52w": 145.83
+    },
+    "IGL": {
+      "price": 145.26,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 193.43,
+      "low52w": 125.63
+    },
+    "WEC": {
+      "price": 114.95,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ICICIBANK": {
+      "price": 1624.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "PFC": {
+      "price": 308.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "KALYANKJIL": {
+      "price": 684.35,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "KIM": {
+      "price": 24.46,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "FE": {
+      "price": 44.9,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NVR": {
+      "price": 4834.72,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "WY": {
+      "price": 18.72,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "JCI": {
+      "price": 141.57,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LMT": {
+      "price": 609.81,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NATIONALUM": {
+      "price": 302.05,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NCC": {
+      "price": 114.59,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "FOX": {
+      "price": 64.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ULTA": {
+      "price": 611.43,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "RSG": {
+      "price": 242.61,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CSGP": {
+      "price": 33.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HCA": {
+      "price": 492.43,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "KR": {
+      "price": 67.39,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TGT": {
+      "price": 159.19,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ADANIENT": {
+      "price": 2265.8,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GNRC": {
+      "price": 228.43,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NOC": {
+      "price": 566.83,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PFG": {
+      "price": 96.58,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CANFINHOME": {
+      "price": 780.15,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "INDUSTOWER": {
+      "price": 371.8,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BR": {
+      "price": 192.26,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BHEL": {
+      "price": 452.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ADI": {
+      "price": 368.22,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CINF": {
+      "price": 177.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PFE": {
+      "price": 26.11,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AAPL": {
+      "price": 342.01,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LT": {
+      "price": 4290.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "AXISBANK": {
+      "price": 1392.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TATAELXSI": {
+      "price": 3800.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GOLDIETF": {
+      "price": 105.01,
       "currency": "INR",
       "asOf": "2026-12-22"
     },
-    "APOLLOHOSP": {
-      "price": 9611.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
+    "CTAS": {
+      "price": 223.06,
+      "currency": "USD",
+      "asOf": "2026-12-21"
     },
-    "ARVIND": {
-      "price": 567.75,
+    "TPR": {
+      "price": 123.14,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "JSWENERGY": {
+      "price": 485.85,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
+    },
+    "SRE": {
+      "price": 78.05,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "JINDALSTEL": {
+      "price": 1092.3,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GALAXYSURF": {
+      "price": 2192.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "STE": {
+      "price": 248.71,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SHW": {
+      "price": 339.68,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PTC": {
+      "price": 196.57,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GLENMARK": {
+      "price": 3290.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GIS": {
+      "price": 30.07,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "J": {
+      "price": 145.59,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ENPH": {
+      "price": 21.87,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "INDHOTEL": {
+      "price": 895.85,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "LODHA": {
+      "price": 1250.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "JKCEMENT": {
+      "price": 4985.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "DE": {
+      "price": 627.04,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AIZ": {
+      "price": 300.49,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NOW": {
+      "price": 78.59,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HSIC": {
+      "price": 86.1,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NWL": {
+      "price": 5.4,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "WRB": {
+      "price": 72.69,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LXCHEM": {
+      "price": 146.2,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BAX": {
+      "price": 25.76,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NHPC": {
+      "price": 75.64,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "SBILIFE": {
+      "price": 1791.2,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TATACONSUM": {
+      "price": 1154.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MPWR": {
+      "price": 1532.54,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PSUBNKBEES": {
+      "price": 103.67,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "DXCM": {
+      "price": 80.29,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SYK": {
+      "price": 291.46,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MPC": {
+      "price": 362.5,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BRIGADE": {
+      "price": 570.25,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "XOM": {
+      "price": 155.9,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NEE": {
+      "price": 82.23,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "OBEROIRLTY": {
+      "price": 1803.0,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2002.3,
+      "low52w": 1386.27
+    },
+    "SETFNIF50": {
+      "price": 276.74,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "CYIENT": {
+      "price": 1464.8,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ABSLNN50ET": {
+      "price": 76.79,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "NTAP": {
+      "price": 198.4,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "FAST": {
+      "price": 51.45,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HFCL": {
+      "price": 175.77,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 282.25,
+      "low52w": 59.76
+    },
+    "NTRS": {
+      "price": 153.96,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 193.85,
+      "low52w": 130.86
+    },
+    "ROST": {
+      "price": 196.3,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 255.92,
+      "low52w": 177.41
+    },
+    "AMD": {
+      "price": 504.94,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LNC": {
+      "price": 38.76,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LEN": {
+      "price": 62.88,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ULTRACEMCO": {
+      "price": 11790.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TATACOMM": {
+      "price": 1753.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
     },
     "ALGN": {
-      "price": 146.02,
+      "price": 145.55,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "CARR": {
-      "price": 49.7,
+    "UDR": {
+      "price": 37.19,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "PH": {
-      "price": 940.36,
+    "MASTEK": {
+      "price": 1569.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "HATSUN": {
+      "price": 1017.7,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NMDC": {
+      "price": 65.8,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BEL": {
+      "price": 426.15,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "LDOS": {
+      "price": 139.31,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "SBICARD": {
-      "price": 534.85,
+    "COF": {
+      "price": 170.37,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CZR": {
+      "price": 29.5,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "RJF": {
+      "price": 152.81,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 182.11,
+      "low52w": 137.85
+    },
+    "TT": {
+      "price": 395.77,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 503.45,
+      "low52w": 344.78
+    },
+    "GLW": {
+      "price": 110.73,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 270.63,
+      "low52w": 83.31
+    },
+    "UHS": {
+      "price": 190.11,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 242.74,
+      "low52w": 139.77
+    },
+    "ALKEM": {
+      "price": 5270.5,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 5875.53,
+      "low52w": 4811.0
+    },
+    "UNH": {
+      "price": 348.73,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 455.86,
+      "low52w": 251.34
+    },
+    "FRT": {
+      "price": 108.1,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 126.84,
+      "low52w": 95.36
+    },
+    "FDS": {
+      "price": 302.8,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 346.75,
+      "low52w": 181.81
+    },
+    "GPN": {
+      "price": 87.85,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 102.63,
+      "low52w": 60.82
+    },
+    "MET": {
+      "price": 90.48,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 106.72,
+      "low52w": 66.02
+    },
+    "ORCL": {
+      "price": 120.98,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 248.46,
+      "low52w": 92.27
+    },
+    "PLD": {
+      "price": 128.76,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 150.86,
+      "low52w": 121.15
+    },
+    "OKE": {
+      "price": 91.18,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 98.75,
+      "low52w": 67.08
+    },
+    "CMS": {
+      "price": 69.1,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BANKBARODA": {
+      "price": 288.95,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CDSL": {
+      "price": 1403.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CPRT": {
+      "price": 33.43,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AEP": {
+      "price": 124.05,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AVY": {
+      "price": 172.46,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ANGELONE": {
+      "price": 397.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BDL": {
+      "price": 1139.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "IVZ": {
+      "price": 27.9,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "COCHINSHIP": {
+      "price": 1089.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CMI": {
+      "price": 440.11,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PYPL": {
+      "price": 55.42,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TMUS": {
+      "price": 168.55,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BPCL": {
+      "price": 297.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MARICO": {
+      "price": 950.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MTCH": {
+      "price": 43.97,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PNBHOUSING": {
+      "price": 1089.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ATUL": {
+      "price": 4925.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "YUM": {
+      "price": 162.05,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SHRIRAMFIN": {
+      "price": 883.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MOREALTY": {
+      "price": 95.03,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "MLM": {
+      "price": 547.21,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CRL": {
+      "price": 350.07,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MDT": {
+      "price": 92.7,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SUMICHEM": {
+      "price": 370.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ROUTE": {
+      "price": 416.7,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NWS": {
+      "price": 29.88,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LUV": {
+      "price": 42.2,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ILMN": {
+      "price": 237.82,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AFFLE": {
+      "price": 1581.3,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "COO": {
+      "price": 57.99,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CVS": {
+      "price": 79.11,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SWKS": {
+      "price": 79.3,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GRMN": {
+      "price": 278.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "D": {
+      "price": 65.48,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MOM30IETF": {
+      "price": 30.76,
       "currency": "INR",
       "asOf": "2026-12-22"
     },
-    "LOW": {
-      "price": 215.38,
+    "HBAN": {
+      "price": 13.34,
       "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "DPZ": {
+      "price": 365.79,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MSFT": {
+      "price": 458.76,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ICICIGI": {
+      "price": 1638.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "KDP": {
+      "price": 32.62,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "IDEA": {
+      "price": 10.97,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "REG": {
+      "price": 72.56,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CMCSA": {
+      "price": 26.23,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "VEDL": {
+      "price": 225.25,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CCL": {
+      "price": 31.09,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "DIS": {
+      "price": 130.73,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "APA": {
+      "price": 40.82,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "COP": {
+      "price": 132.37,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AKAM": {
+      "price": 119.34,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HAVELLS": {
+      "price": 1052.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ECL": {
+      "price": 303.39,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ETSY": {
+      "price": 74.3,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "UAL": {
+      "price": 106.51,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AEE": {
+      "price": 107.18,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LOW": {
+      "price": 215.68,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TYL": {
+      "price": 404.27,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NEXT50BETA": {
+      "price": 77.74,
+      "currency": "INR",
       "asOf": "2026-12-22"
+    },
+    "KMB": {
+      "price": 102.59,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MGM": {
+      "price": 33.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LNT": {
+      "price": 69.59,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LKQ": {
+      "price": 18.68,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "KMX": {
+      "price": 58.92,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ASTRAL": {
+      "price": 1202.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "WFC": {
+      "price": 78.25,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LYV": {
+      "price": 190.85,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ADP": {
+      "price": 307.76,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "FITB": {
+      "price": 46.69,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TAJGVK": {
+      "price": 288.1,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "LIQUIDBEES": {
+      "price": 999.99,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "CHTR": {
+      "price": 174.92,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "METROBRAND": {
+      "price": 842.7,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "YATHARTH": {
+      "price": 1114.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "FFIV": {
+      "price": 453.54,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "JKHY": {
+      "price": 151.36,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PETRONET": {
+      "price": 332.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CTSH": {
+      "price": 60.24,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MKC": {
+      "price": 45.56,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PNB": {
+      "price": 141.22,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MUTHOOTFIN": {
+      "price": 2463.7,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ABCAPITAL": {
+      "price": 405.95,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CONCOR": {
+      "price": 400.3,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "SIEMENS": {
+      "price": 3799.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CBOE": {
+      "price": 368.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HEIDELBERG": {
+      "price": 113.68,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NOCIL": {
+      "price": 127.31,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "DTE": {
+      "price": 133.11,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NIFTYBEES": {
+      "price": 292.62,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "AAVAS": {
+      "price": 1096.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "KIMS": {
+      "price": 763.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CHALET": {
+      "price": 918.95,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BBY": {
+      "price": 91.88,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LW": {
+      "price": 50.07,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MCHP": {
+      "price": 64.93,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ABBV": {
+      "price": 287.33,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PAYC": {
+      "price": 241.71,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PAYX": {
+      "price": 107.46,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ATGL": {
+      "price": 506.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TAP": {
+      "price": 36.48,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TSCO": {
+      "price": 34.66,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "EASEMYTRIP": {
+      "price": 6.2,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "WST": {
+      "price": 377.83,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NV20BEES": {
+      "price": 146.96,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "FIS": {
+      "price": 24.55,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "RELAXO": {
+      "price": 255.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "AUTOIETF": {
+      "price": 29.45,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "OTIS": {
+      "price": 69.71,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "RAMCOCEM": {
+      "price": 740.15,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "F": {
+      "price": 12.5,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "VZ": {
+      "price": 50.18,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "FTV": {
+      "price": 64.38,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ETN": {
+      "price": 337.04,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SOBHA": {
+      "price": 1317.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "AMGN": {
+      "price": 470.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "EOG": {
+      "price": 143.57,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "IRCTC": {
+      "price": 433.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "VBL": {
+      "price": 428.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ZYDUSLIFE": {
+      "price": 1330.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "XEL": {
+      "price": 78.22,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "JBHT": {
+      "price": 220.78,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MO": {
+      "price": 75.8,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ZBH": {
+      "price": 102.88,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GNFC": {
+      "price": 427.3,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ROL": {
+      "price": 37.8,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "COROMANDEL": {
+      "price": 2065.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "HPQ": {
+      "price": 31.09,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LRCX": {
+      "price": 191.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "RAYMOND": {
+      "price": 1089.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "SUPREMEIND": {
+      "price": 2970.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ALLE": {
+      "price": 180.44,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "INCY": {
+      "price": 116.26,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BBWI": {
+      "price": 13.92,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NUE": {
+      "price": 265.7,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GRINDWELL": {
+      "price": 1745.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "IQV": {
+      "price": 272.0,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "VNO": {
+      "price": 37.48,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "WIPRO": {
+      "price": 189.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "POWERGRID": {
+      "price": 266.7,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "L": {
+      "price": 103.92,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BOSCHLTD": {
+      "price": 56600.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MAA": {
+      "price": 118.34,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "VTRS": {
+      "price": 19.59,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "APH": {
+      "price": 79.21,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CSCO": {
+      "price": 131.5,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TXT": {
+      "price": 80.27,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "REGN": {
+      "price": 1029.86,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HDFCBANK": {
+      "price": 868.45,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "RF": {
+      "price": 24.09,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SUNDARMFIN": {
+      "price": 4119.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "PHARMABEES": {
+      "price": 32.32,
+      "currency": "INR",
+      "asOf": "2026-12-22"
+    },
+    "IRM": {
+      "price": 112.17,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "META": {
+      "price": 722.49,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "IIFL": {
+      "price": 458.3,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "SILVER": {
+      "price": 148.56,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "SNPS": {
+      "price": 472.57,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "3MINDIA": {
+      "price": 27905.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "IXIGO": {
+      "price": 158.01,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "PARAS": {
+      "price": 1613.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "SO": {
+      "price": 92.14,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "INVH": {
+      "price": 27.12,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CAT": {
+      "price": 581.44,
+      "currency": "USD",
+      "asOf": "2026-12-21"
     },
     "SBNY": {
       "price": 0.09,
       "currency": "USD",
       "asOf": "2026-12-21"
     },
-    "KOTAKBANK": {
-      "price": 514.25,
+    "DELHIVERY": {
+      "price": 465.0,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "CLX": {
-      "price": 105.13,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DGX": {
-      "price": 270.64,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AMP": {
-      "price": 473.53,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PWR": {
-      "price": 652.32,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "T": {
-      "price": 23.75,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "XEL": {
-      "price": 78.69,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "NESTLEIND": {
-      "price": 1310.0,
+    "DRREDDY": {
+      "price": 1327.0,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "TDG": {
-      "price": 1279.67,
+    "RL": {
+      "price": 380.39,
       "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PNR": {
-      "price": 66.08,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "FITB": {
-      "price": 46.4,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ALKYLAMINE": {
-      "price": 1429.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CONSUMBEES": {
-      "price": 136.35,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "KDP": {
-      "price": 32.84,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ABT": {
-      "price": 106.7,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DTE": {
-      "price": 134.48,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "STE": {
-      "price": 250.94,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CYIENTDLM": {
-      "price": 875.75,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "VGUARD": {
-      "price": 288.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SHW": {
-      "price": 340.63,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "HUDCO": {
-      "price": 148.78,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "ADANIGREEN": {
-      "price": 1053.9,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "V": {
-      "price": 438.54,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PM": {
-      "price": 182.05,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MAFANG": {
-      "price": 235.67,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "RBLBANK": {
-      "price": 405.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "RATNAMANI": {
-      "price": 2150.3,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SUMICHEM": {
-      "price": 356.9,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CF": {
-      "price": 110.88,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "BKNG": {
-      "price": 152.63,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MOH": {
-      "price": 217.38,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "AMBER": {
-      "price": 6350.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "LEN": {
-      "price": 62.38,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "IR": {
-      "price": 84.59,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ETR": {
-      "price": 104.04,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DG": {
-      "price": 139.74,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "NWSA": {
-      "price": 26.51,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "PERSISTENT": {
-      "price": 6325.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CROMPTON": {
-      "price": 224.55,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "NV20": {
-      "price": 12415.4,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "HCLTECH": {
-      "price": 1443.1,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "GRINDWELL": {
-      "price": 1697.8,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "NCLH": {
-      "price": 18.63,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "COLPAL": {
-      "price": 1624.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "L": {
-      "price": 105.17,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SPG": {
-      "price": 220.53,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "LH": {
-      "price": 381.27,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "SILVER": {
-      "price": 143.39,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "ROP": {
-      "price": 453.24,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MAPMYINDIA": {
-      "price": 782.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "ATGL": {
-      "price": 491.8,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "POLYCAB": {
-      "price": 7260.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "DD": {
-      "price": 150.07,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "IQV": {
-      "price": 271.4,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DOV": {
-      "price": 195.4,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "CENTURYPLY": {
-      "price": 607.85,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "EXPD": {
-      "price": 200.4,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DRI": {
-      "price": 244.46,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "FFIV": {
-      "price": 445.54,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DMART": {
-      "price": 3459.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
     "PPL": {
-      "price": 32.98,
+      "price": 32.83,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "GS": {
-      "price": 807.07,
+    "GPC": {
+      "price": 116.81,
       "currency": "USD",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "NDAQ": {
-      "price": 113.18,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ASTRAL": {
-      "price": 1170.8,
+    "DATAPATTNS": {
+      "price": 5190.7,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-21"
     },
-    "GL": {
-      "price": 140.35,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "ABSLAMC": {
-      "price": 874.0,
+    "NV20": {
+      "price": 14.71,
       "currency": "INR",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-17"
     },
-    "LUPIN": {
-      "price": 2145.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "MOLOWVOL": {
-      "price": 36.3,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "NTAP": {
-      "price": 197.31,
+    "CMG": {
+      "price": 36.08,
       "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "IREDA": {
-      "price": 109.78,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SPIC": {
-      "price": 56.09,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CTVA": {
-      "price": 7.59,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "MOTHERSON": {
-      "price": 164.22,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "F": {
-      "price": 12.53,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "EICHERMOT": {
-      "price": 8362.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "KAYNES": {
-      "price": 2588.0,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "IRCTC": {
-      "price": 429.05,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "SANOFI": {
-      "price": 3293.5,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "CHOLAFIN": {
-      "price": 1726.8,
-      "currency": "INR",
-      "asOf": "2026-12-22"
-    },
-    "BAC": {
-      "price": 46.35,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "BR": {
-      "price": 195.25,
-      "currency": "USD",
-      "asOf": "2026-12-22"
-    },
-    "DVA": {
-      "price": 161.3,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 247.49,
-      "low52w": 101.0
-    },
-    "DXC": {
-      "price": 14.7,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 16.38,
-      "low52w": 7.9
-    },
-    "DHR": {
-      "price": 237.44,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 241.35,
-      "low52w": 160.31
-    },
-    "AEE": {
-      "price": 107.69,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 116.71,
-      "low52w": 95.23
-    },
-    "RCL": {
-      "price": 312.39,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 350.59,
-      "low52w": 222.22
-    },
-    "POONAWALLA": {
-      "price": 528.15,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 544.5,
-      "low52w": 361.2
-    },
-    "CAMPUS": {
-      "price": 211.67,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 282.81,
-      "low52w": 182.15
-    },
-    "MIDHANI": {
-      "price": 397.05,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 480.95,
-      "low52w": 265.85
-    },
-    "AJG": {
-      "price": 282.99,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 297.22,
-      "low52w": 189.15
-    },
-    "HD": {
-      "price": 328.45,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 386.64,
-      "low52w": 275.34
-    },
-    "ENPH": {
-      "price": 21.4,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 73.74,
-      "low52w": 19.08
+      "asOf": "2026-12-21"
     },
     "KEYS": {
-      "price": 312.17,
+      "price": 329.13,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 389.93,
-      "low52w": 202.0
+      "asOf": "2026-12-21"
     },
-    "ARE": {
-      "price": 38.75,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 57.21,
-      "low52w": 37.4
-    },
-    "HINDALCO": {
-      "price": 921.5,
+    "MONIFTY500": {
+      "price": 24.64,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1169.9,
-      "low52w": 831.61
+      "asOf": "2026-12-17"
     },
-    "ALKEM": {
-      "price": 5268.5,
+    "MSCI": {
+      "price": 637.0,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SAPPHIRE": {
+      "price": 200.05,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5875.53,
-      "low52w": 4811.0
+      "asOf": "2026-12-21"
     },
-    "NOCIL": {
-      "price": 124.81,
+    "MANYAVAR": {
+      "price": 482.45,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 211.2,
-      "low52w": 123.0
+      "asOf": "2026-12-21"
     },
-    "PCG": {
-      "price": 14.76,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 18.97,
-      "low52w": 11.77
-    },
-    "HEIDELBERG": {
-      "price": 113.86,
+    "SJVN": {
+      "price": 53.19,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 173.0,
-      "low52w": 112.25
+      "asOf": "2026-12-21"
     },
-    "KR": {
-      "price": 68.04,
+    "SLB": {
+      "price": 45.76,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 75.24,
-      "low52w": 53.48
+      "asOf": "2026-12-21"
     },
-    "LNT": {
-      "price": 70.15,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 77.62,
-      "low52w": 61.94
-    },
-    "GRANULES": {
-      "price": 855.3,
+    "SPIC": {
+      "price": 57.25,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 923.65,
-      "low52w": 530.69
+      "asOf": "2026-12-21"
     },
-    "AIZ": {
-      "price": 302.17,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 329.0,
-      "low52w": 207.02
-    },
-    "NV20BEES": {
-      "price": 145.99,
+    "RECLTD": {
+      "price": 279.35,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 160.0,
-      "low52w": 128.49
+      "asOf": "2026-12-21"
     },
-    "NAVINFLUOR": {
-      "price": 11636.0,
+    "RATNAMANI": {
+      "price": 2179.8,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 12090.0,
-      "low52w": 5594.66
+      "asOf": "2026-12-21"
     },
-    "DHI": {
-      "price": 129.38,
+    "NVDA": {
+      "price": 141.44,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 169.71,
-      "low52w": 127.78
-    },
-    "AKAM": {
-      "price": 119.85,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 165.45,
-      "low52w": 77.37
-    },
-    "JCI": {
-      "price": 139.86,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 159.96,
-      "low52w": 107.18
-    },
-    "PHARMABEES": {
-      "price": 32.32,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 33.02,
-      "low52w": 21.69
-    },
-    "HSY": {
-      "price": 170.47,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 233.83,
-      "low52w": 154.86
-    },
-    "EMN": {
-      "price": 55.44,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 79.31,
-      "low52w": 53.25
-    },
-    "GICRE": {
-      "price": 325.2,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 402.4,
-      "low52w": 308.0
-    },
-    "PIIND": {
-      "price": 1270.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 3382.28,
-      "low52w": 1270.0
-    },
-    "TEL": {
-      "price": 215.06,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 249.68,
-      "low52w": 188.83
-    },
-    "TROW": {
-      "price": 93.55,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 118.8,
-      "low52w": 82.0
-    },
-    "RJF": {
-      "price": 152.79,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 182.11,
-      "low52w": 137.85
-    },
-    "NEE": {
-      "price": 82.96,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 96.59,
-      "low52w": 73.87
-    },
-    "NATIONALUM": {
-      "price": 296.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 437.35,
-      "low52w": 271.22
-    },
-    "GPN": {
-      "price": 88.5,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 102.63,
-      "low52w": 60.82
-    },
-    "DLTR": {
-      "price": 146.88,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 156.99,
-      "low52w": 85.88
-    },
-    "VFC": {
-      "price": 17.44,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 22.3,
-      "low52w": 12.4
+      "asOf": "2026-12-21"
     },
     "SOLARINDS": {
-      "price": 19770.0,
+      "price": 19910.0,
       "currency": "INR",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-21",
       "high52w": 22700.0,
       "low52w": 11817.02
     },
-    "LXCHEM": {
-      "price": 139.6,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 203.8,
-      "low52w": 107.42
-    },
-    "PG": {
-      "price": 174.49,
+    "GOOG": {
+      "price": 285.87,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 178.24,
-      "low52w": 133.74
+      "asOf": "2026-12-21"
     },
-    "RATEGAIN": {
-      "price": 520.3,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1050.0,
-      "low52w": 437.0
-    },
-    "TATACHEM": {
-      "price": 647.1,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 841.91,
-      "low52w": 570.05
-    },
-    "VMC": {
-      "price": 278.92,
+    "CF": {
+      "price": 110.9,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 328.59,
-      "low52w": 236.59
-    },
-    "FORTIS": {
-      "price": 881.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1009.03,
-      "low52w": 704.95
-    },
-    "MSCI": {
-      "price": 638.87,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 678.9,
-      "low52w": 495.93
-    },
-    "POWERMECH": {
-      "price": 2357.4,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 3005.64,
-      "low52w": 1716.64
-    },
-    "RAINBOW": {
-      "price": 1317.0,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1610.0,
-      "low52w": 1081.46
-    },
-    "HAS": {
-      "price": 106.57,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 123.88,
-      "low52w": 74.19
-    },
-    "MOREALTY": {
-      "price": 92.57,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 99.95,
-      "low52w": 64.0
-    },
-    "JSL": {
-      "price": 701.85,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 879.22,
-      "low52w": 649.53
-    },
-    "NVR": {
-      "price": 4848.45,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 8200.0,
-      "low52w": 4792.0
-    },
-    "METROBRAND": {
-      "price": 811.45,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1214.52,
-      "low52w": 793.65
+      "asOf": "2026-12-21"
     },
     "ZION": {
-      "price": 55.39,
+      "price": 55.78,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 72.32,
-      "low52w": 51.58
+      "asOf": "2026-12-21"
     },
-    "INFY": {
-      "price": 1118.1,
+    "DHANUKA": {
+      "price": 855.05,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1653.52,
-      "low52w": 958.44
+      "asOf": "2026-12-21"
+    },
+    "BSE": {
+      "price": 4288.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "RVNL": {
+      "price": 181.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NAVINFLUOR": {
+      "price": 11736.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CESC": {
+      "price": 131.55,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "DRI": {
+      "price": 241.8,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AOS": {
+      "price": 60.45,
+      "currency": "USD",
+      "asOf": "2026-12-21",
+      "high52w": 80.43,
+      "low52w": 53.51
+    },
+    "APD": {
+      "price": 291.09,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TROW": {
+      "price": 94.02,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ONGC": {
+      "price": 216.87,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "WHIRLPOOL": {
+      "price": 781.75,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "RELIANCE": {
+      "price": 1235.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "HSY": {
+      "price": 167.93,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NSLNISP": {
+      "price": 34.79,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "WAT": {
+      "price": 487.0,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GOLDBEES": {
+      "price": 103.04,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "HCLTECH": {
+      "price": 1451.7,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ANET": {
+      "price": 230.67,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LLY": {
+      "price": 1314.47,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NIACL": {
+      "price": 139.14,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "WHR": {
+      "price": 22.23,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "IDFCFIRSTB": {
+      "price": 80.25,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "INTU": {
+      "price": 276.47,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "KPITTECH": {
+      "price": 561.75,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "EXPE": {
+      "price": 236.78,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "DVN": {
+      "price": 42.06,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "KEY": {
+      "price": 17.98,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ASIANPAINT": {
+      "price": 2550.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "RHI": {
+      "price": 35.39,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "STX": {
+      "price": 611.68,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MCK": {
+      "price": 1059.04,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BAJAJFINSV": {
+      "price": 1835.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CHOLAFIN": {
+      "price": 1743.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "LALPATHLAB": {
+      "price": 1955.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "LUMN": {
+      "price": 5.28,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HST": {
+      "price": 23.85,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SENCO": {
+      "price": 274.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TATASTEEL": {
+      "price": 160.91,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BANDHANBNK": {
+      "price": 152.85,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "LTTS": {
+      "price": 4508.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CSX": {
+      "price": 48.1,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "EQIX": {
+      "price": 1055.02,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TCS": {
+      "price": 2513.7,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BSX": {
+      "price": 45.54,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "COALINDIA": {
+      "price": 386.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "AME": {
+      "price": 241.49,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ASHOKLEY": {
+      "price": 144.05,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "HD": {
+      "price": 327.56,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NWSA": {
+      "price": 26.42,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MU": {
+      "price": 800.0,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GSFC": {
+      "price": 132.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BIO": {
+      "price": 358.75,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CPSEETF": {
+      "price": 91.37,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "EW": {
+      "price": 105.85,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LHX": {
+      "price": 272.31,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SWK": {
+      "price": 99.77,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GL": {
+      "price": 140.37,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NFLX": {
+      "price": 63.07,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BAJAJ-AUTO": {
+      "price": 10380.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GILLETTE": {
+      "price": 7408.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "WESTLIFE": {
+      "price": 579.05,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CLEAN": {
+      "price": 621.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "COLPAL": {
+      "price": 1685.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MMM": {
+      "price": 185.23,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "WYNN": {
+      "price": 81.34,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "IPCALAB": {
+      "price": 1818.3,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MSI": {
+      "price": 560.19,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SAIL": {
+      "price": 153.94,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ED": {
+      "price": 114.75,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MAXHEALTH": {
+      "price": 1136.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MOS": {
+      "price": 21.98,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "KAYNES": {
+      "price": 2632.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "BXP": {
+      "price": 62.99,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PAYTM": {
+      "price": 1643.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "UPL": {
+      "price": 498.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "RADICO": {
+      "price": 4258.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "IR": {
+      "price": 85.04,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ATO": {
+      "price": 163.48,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NEM": {
+      "price": 106.69,
+      "currency": "USD",
+      "asOf": "2026-12-21"
     },
     "ICICIPRULI": {
       "price": 454.85,
       "currency": "INR",
-      "asOf": "2026-12-21",
-      "high52w": 525.75,
-      "low52w": 401.65
+      "asOf": "2026-12-21"
     },
-    "MANAPPURAM": {
-      "price": 239.0,
+    "M&M": {
+      "price": 3484.6,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 379.17,
-      "low52w": 236.5
+      "asOf": "2026-12-21"
     },
-    "CANFINHOME": {
-      "price": 754.75,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 962.69,
-      "low52w": 693.0
-    },
-    "BIKAJI": {
-      "price": 475.9,
-      "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 767.0,
-      "low52w": 446.1
-    },
-    "ADI": {
-      "price": 354.64,
+    "VRSN": {
+      "price": 332.69,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 443.16,
-      "low52w": 267.22
+      "asOf": "2026-12-21"
     },
-    "DCMSHRIRAM": {
-      "price": 805.0,
+    "VICI": {
+      "price": 23.52,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "EXR": {
+      "price": 155.2,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NI": {
+      "price": 42.91,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PHM": {
+      "price": 112.0,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "DG": {
+      "price": 138.99,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TANLA": {
+      "price": 571.35,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1314.19,
-      "low52w": 786.1
+      "asOf": "2026-12-21"
     },
-    "MDLZ": {
-      "price": 62.93,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 68.92,
-      "low52w": 49.9
-    },
-    "BOSCHLTD": {
-      "price": 54735.0,
+    "ABSLAMC": {
+      "price": 878.9,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 59350.0,
-      "low52w": 28422.96
+      "asOf": "2026-12-21"
     },
-    "CESC": {
-      "price": 129.69,
+    "CDW": {
+      "price": 183.93,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HEROMOTOCO": {
+      "price": 5314.0,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 197.2,
-      "low52w": 122.05
+      "asOf": "2026-12-21"
     },
-    "CSGP": {
-      "price": 32.43,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 70.57,
-      "low52w": 25.89
-    },
-    "LIN": {
-      "price": 501.92,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 544.73,
-      "low52w": 415.16
-    },
-    "JKCEMENT": {
-      "price": 4975.0,
+    "TIINDIA": {
+      "price": 2062.4,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 6082.36,
-      "low52w": 4654.18
+      "asOf": "2026-12-21"
     },
-    "HPE": {
-      "price": 47.82,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 73.29,
-      "low52w": 19.54
+    "RAILTEL": {
+      "price": 236.81,
+      "currency": "INR",
+      "asOf": "2026-12-21"
     },
-    "LRCX": {
-      "price": 176.73,
+    "BAC": {
+      "price": 46.9,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 437.34,
-      "low52w": 169.98
+      "asOf": "2026-12-21"
+    },
+    "POLICYBZR": {
+      "price": 1243.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "STARCEMENT": {
+      "price": 154.33,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "HDFCMOMENT": {
+      "price": 30.68,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "C": {
+      "price": 110.65,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "DUK": {
+      "price": 125.64,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MNST": {
+      "price": 43.57,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HINDALCO": {
+      "price": 920.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "DHI": {
+      "price": 128.23,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CANBK": {
+      "price": 124.17,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "YATRA": {
+      "price": 102.03,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TFX": {
+      "price": 162.71,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GILD": {
+      "price": 155.66,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SANOFI": {
+      "price": 3300.8,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GOKEX": {
+      "price": 950.85,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GTLINFRA": {
+      "price": 1.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "RCL": {
+      "price": 318.11,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "NXPI": {
+      "price": 272.35,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "EICHERMOT": {
+      "price": 8363.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
     },
     "GD": {
-      "price": 377.75,
+      "price": 374.88,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 398.07,
-      "low52w": 303.95
+      "asOf": "2026-12-21"
+    },
+    "CYIENTDLM": {
+      "price": 869.85,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GAIL": {
+      "price": 181.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TSLA": {
+      "price": 391.54,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CROMPTON": {
+      "price": 226.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "URI": {
+      "price": 1107.24,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HPE": {
+      "price": 48.46,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AON": {
+      "price": 319.74,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "FISV": {
+      "price": 48.72,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SJM": {
+      "price": 124.48,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "UPS": {
+      "price": 112.34,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "VLO": {
+      "price": 360.98,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ICE": {
+      "price": 177.5,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SKFINDIA": {
+      "price": 1386.1,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "TATAPOWER": {
+      "price": 324.4,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 462.04,
+      "low52w": 319.1
+    },
+    "MANKIND": {
+      "price": 2796.6,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 2864.7,
+      "low52w": 1909.7
+    },
+    "TRIDENT": {
+      "price": 25.27,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 30.31,
+      "low52w": 20.15
+    },
+    "IGPL": {
+      "price": 481.35,
+      "currency": "INR",
+      "asOf": "2026-12-21",
+      "high52w": 607.08,
+      "low52w": 306.25
+    },
+    "LYB": {
+      "price": 47.3,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BRO": {
+      "price": 72.81,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LVS": {
+      "price": 35.58,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CARTRADE": {
+      "price": 2517.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NDSN": {
+      "price": 328.12,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "APLAPOLLO": {
+      "price": 1639.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CE": {
+      "price": 44.18,
+      "currency": "USD",
+      "asOf": "2026-12-21"
     },
     "PIDILITIND": {
-      "price": 1580.5,
+      "price": 1598.6,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 1707.5,
-      "low52w": 1250.0
+      "asOf": "2026-12-21"
+    },
+    "CME": {
+      "price": 313.81,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ARVIND": {
+      "price": 568.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "AMT": {
+      "price": 199.07,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BATAINDIA": {
+      "price": 595.5,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "WM": {
+      "price": 235.42,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MANAPPURAM": {
+      "price": 246.9,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CTVA": {
+      "price": 7.76,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SUNPHARMA": {
+      "price": 2160.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ALKYLAMINE": {
+      "price": 1477.6,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ITC": {
+      "price": 301.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "METROPOLIS": {
+      "price": 662.8,
+      "currency": "INR",
+      "asOf": "2026-12-21"
     },
     "BWA": {
-      "price": 49.11,
+      "price": 49.49,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 78.35,
-      "low52w": 44.39
+      "asOf": "2026-12-21"
     },
-    "HAL": {
-      "price": 5750.0,
+    "JPPOWER": {
+      "price": 11.08,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 5965.0,
-      "low52w": 3472.06
+      "asOf": "2026-12-21"
     },
-    "LICHSGFIN": {
-      "price": 529.8,
+    "NSC": {
+      "price": 321.37,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PHOENIXLTD": {
+      "price": 2237.0,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 625.8,
-      "low52w": 449.87
+      "asOf": "2026-12-21"
     },
-    "PFG": {
-      "price": 96.7,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 120.24,
-      "low52w": 82.99
-    },
-    "FDS": {
-      "price": 307.54,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 346.75,
-      "low52w": 181.81
-    },
-    "SILVERBEES": {
-      "price": 137.11,
+    "BHARTIARTL": {
+      "price": 2016.9,
       "currency": "INR",
-      "asOf": "2026-12-22",
-      "high52w": 360.0,
-      "low52w": 136.62
+      "asOf": "2026-12-21"
     },
-    "CFG": {
-      "price": 54.49,
-      "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 74.73,
-      "low52w": 52.53
+    "RBLBANK": {
+      "price": 408.45,
+      "currency": "INR",
+      "asOf": "2026-12-21"
     },
-    "EBAY": {
-      "price": 100.43,
+    "ABT": {
+      "price": 105.55,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 127.37,
-      "low52w": 77.1
+      "asOf": "2026-12-21"
     },
-    "KIM": {
-      "price": 24.5,
+    "ROP": {
+      "price": 450.68,
       "currency": "USD",
-      "asOf": "2026-12-22",
-      "high52w": 26.16,
-      "low52w": 19.03
+      "asOf": "2026-12-21"
+    },
+    "IDXX": {
+      "price": 719.28,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ABBOTINDIA": {
+      "price": 26760.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "RMD": {
+      "price": 241.25,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "GLOBUSSPR": {
+      "price": 667.2,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "EVRG": {
+      "price": 82.46,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "IP": {
+      "price": 28.82,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CLX": {
+      "price": 104.45,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LH": {
+      "price": 380.49,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BIOCON": {
+      "price": 434.8,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "SONACOMS": {
+      "price": 985.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CHRW": {
+      "price": 144.15,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BEN": {
+      "price": 30.92,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MAR": {
+      "price": 401.12,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ADBE": {
+      "price": 202.61,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PRESTIGE": {
+      "price": 1644.2,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "CARR": {
+      "price": 49.47,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MIDHANI": {
+      "price": 402.05,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "PVRINOX": {
+      "price": 1671.4,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "KLAC": {
+      "price": 147.04,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "DAL": {
+      "price": 82.21,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "EPAM": {
+      "price": 156.07,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "MA": {
+      "price": 658.99,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "BALKRISIND": {
+      "price": 2382.0,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "GRANULES": {
+      "price": 862.75,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ZEEL": {
+      "price": 61.62,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "ON": {
+      "price": 71.07,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ITBEES": {
+      "price": 36.07,
+      "currency": "INR",
+      "asOf": "2026-12-17"
+    },
+    "YESBANK": {
+      "price": 18.47,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "NKE": {
+      "price": 32.39,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "SPG": {
+      "price": 219.53,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "LOWVOLIETF": {
+      "price": 22.66,
+      "currency": "INR",
+      "asOf": "2026-12-22"
+    },
+    "EXC": {
+      "price": 43.38,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CAH": {
+      "price": 270.18,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "FANG": {
+      "price": 171.13,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AFL": {
+      "price": 113.91,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "TEL": {
+      "price": 217.94,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HDFCLIFE": {
+      "price": 590.3,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "HOMEFIRST": {
+      "price": 902.65,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "MTB": {
+      "price": 188.05,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "PSA": {
+      "price": 320.59,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "ETR": {
+      "price": 103.65,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "HRL": {
+      "price": 18.41,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "OXY": {
+      "price": 50.98,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "M&MFIN": {
+      "price": 258.15,
+      "currency": "INR",
+      "asOf": "2026-12-21"
+    },
+    "SNA": {
+      "price": 344.03,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "FMC": {
+      "price": 3.81,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "CVX": {
+      "price": 204.29,
+      "currency": "USD",
+      "asOf": "2026-12-21"
+    },
+    "AMP": {
+      "price": 472.32,
+      "currency": "USD",
+      "asOf": "2026-12-21"
     }
   }
 }
